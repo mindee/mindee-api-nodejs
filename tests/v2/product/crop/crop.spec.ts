@@ -6,8 +6,8 @@ import { Polygon } from "@/geometry/index.js";
 import { crop } from "@/v2/product/index.js";
 import { ExtractionResponse } from "@/v2/product/index.js";
 
-import { V2_PRODUCT_PATH } from "../../index.js";
-import { loadV2Response } from "./utils.js";
+import { V2_PRODUCT_PATH } from "../../../index.js";
+import { loadV2Response } from "../utils.js";
 
 describe("MindeeV2 - Crop Response", async () => {
   it("should load a single result", async () => {
