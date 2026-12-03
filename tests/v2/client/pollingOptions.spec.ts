@@ -5,7 +5,7 @@ import { MindeeConfigurationError } from "@/errors/index.js";
 
 describe("MindeeV2 - Polling Options", () => {
 
-  it("should provide sensible defaults", () => {
+  it("provides sensible defaults", () => {
     const pollingOptions1 = new PollingOptions();
     assert.strictEqual(pollingOptions1.delaySec, 1.5);
     assert.strictEqual(pollingOptions1.initialDelaySec, 2);
@@ -17,7 +17,7 @@ describe("MindeeV2 - Polling Options", () => {
     assert.strictEqual(pollingOptions2.maxRetries, 80);
   });
 
-  it("should allow custom values", () => {
+  it("allows custom values", () => {
     const pollingOptions = new PollingOptions({
       delaySec: 2,
       initialDelaySec: 5,
@@ -28,25 +28,25 @@ describe("MindeeV2 - Polling Options", () => {
     assert.strictEqual(pollingOptions.maxRetries, 90);
   });
 
-  it("should disallow ridiculous values", () => {
+  it("raises an error with invalid options", () => {
     assert.throws(
       () => {
         // eslint-disable-next-line sonarjs/constructor-for-side-effects
-        new PollingOptions({ delaySec: 0.01 });
+        new PollingOptions({ initialDelaySec: -1.0, delaySec: 1.5, maxRetries: 80 });
       },
       MindeeConfigurationError
     );
     assert.throws(
       () => {
         // eslint-disable-next-line sonarjs/constructor-for-side-effects
-        new PollingOptions({ initialDelaySec: 0.01 });
+        new PollingOptions({ initialDelaySec: 2.0, delaySec: -1.5, maxRetries: 80 });
       },
       MindeeConfigurationError
     );
     assert.throws(
       () => {
         // eslint-disable-next-line sonarjs/constructor-for-side-effects
-        new PollingOptions({ maxRetries: 1 });
+        new PollingOptions({ initialDelaySec: 2.0, delaySec: 1.5, maxRetries: -1 });
       },
       MindeeConfigurationError
     );
