@@ -46,6 +46,10 @@ export class PaymentDetailsField extends Field {
    * The bank's SWIFT Business Identifier Code (BIC).
    */
   swift?: string;
+  /**
+   * The UK and Irish sort code (6 digits).
+   */
+  sortCode?: string;
 
   /**
    * @param {PaymentDetailsConstructor} constructor Constructor parameters.
@@ -79,6 +83,9 @@ export class PaymentDetailsField extends Field {
     if (PaymentDetailsField.#isKeySet(prediction[swiftKey])) {
       this.swift = prediction[swiftKey];
     }
+    if (PaymentDetailsField.#isKeySet(prediction["sort_code"])) {
+      this.sortCode = prediction["sort_code"];
+    }
   }
 
   static #isKeySet(value: any): boolean {
@@ -101,6 +108,9 @@ export class PaymentDetailsField extends Field {
     }
     if (this.swift !== undefined) {
       str += `${this.swift}; `;
+    }
+    if (this.sortCode !== undefined) {
+      str += `${this.sortCode}; `;
     }
     return str;
   }
