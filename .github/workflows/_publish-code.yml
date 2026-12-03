@@ -13,9 +13,6 @@ jobs:
       - name: Check out Git repository
         uses: actions/checkout@v7
 
-      - name: Install Dependencies
-        run: sudo apt-get install pcregrep
-
       - name: Set up Node.js
         uses: actions/setup-node@v7
         with:
@@ -40,7 +37,7 @@ jobs:
           # Normal versions are published to the 'latest' tag.
           #
           git_tag=$(git tag --sort=-v:refname | head -n 1)
-          tag=$(echo "${git_tag}" | pcregrep -e '-(alpha|beta|rc)[0-9]?$' -o1 || true)
+          tag=$(echo "${git_tag}" | sed -E -n 's/.*-(alpha|beta|rc)[0-9]?$/\1/p')
           if [ -n "${tag}" ]; then
             npm_tag="${tag}"
           else
