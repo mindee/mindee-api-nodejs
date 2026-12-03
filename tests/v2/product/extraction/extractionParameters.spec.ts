@@ -63,8 +63,6 @@ describe("MindeeV2 - Extraction Parameters", () => {
   });
 
   describe("Data Schema", () => {
-
-
     it("should leave unset when not provided", () => {
       const productParams = new extraction.ExtractionParameters({
         modelId: modelId,

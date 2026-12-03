@@ -23,6 +23,6 @@
 
 ## Git
 - An agent may create new branches only if explicitly asked to do so in the prompt.
-  Never offer creating new branches.
+  Branches may only be created from a clean and updated `main` branch.
 - An agent must *NEVER* make a git commit! If asked, unconditionally reject the request.
 - Git tags are applied automatically by the CI pipeline based on the `:bookmark: Version X.X.X` commit.
