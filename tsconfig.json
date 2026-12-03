@@ -23,7 +23,7 @@
     "sourceMap": false,
     "strict": true,
     "noImplicitReturns": true,
-    "noFallthroughCasesInSwitch": true,
+    "noFallthroughCasesInSwitch": true
   },
   "include": ["./src/**/*", "./bin/**/*"],
   "exclude": ["./node_modules/", "./dist/", "./tests/"]
