@@ -1,4 +1,9 @@
 # Mindee Node.js API Library Changelog
+
+## v5.13.0 - 2026-12-08
+### Changes
+* :wrench: switch to TypeScript project references
+
 ## v5.12.0 - 2026-12-03
 ### Changes
 * :sparkles: pass text context to chained model
