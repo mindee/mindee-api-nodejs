@@ -1,5 +1,5 @@
-import { StringDict } from "@/parsing/stringDict.js";
-import { Polygon } from "@/geometry/index.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { Polygon } from "#geometry/index.js";
 
 /**
  * List of page groups. Each group represents a single invoice within a multi-invoice document.

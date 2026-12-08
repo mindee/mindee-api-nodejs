@@ -1,5 +1,5 @@
-import { StringDict } from "@/parsing/stringDict.js";
-import { BaseResponse } from "@/v2/parsing/index.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { BaseResponse } from "#v2/parsing/index.js";
 import { CropInference } from "./cropInference.js";
 
 /**

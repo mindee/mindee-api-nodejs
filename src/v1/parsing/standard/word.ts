@@ -1,5 +1,5 @@
-import { Polygon } from "@/geometry/index.js";
-import { StringDict } from "@/parsing/index.js";
+import { Polygon } from "#geometry/index.js";
+import { StringDict } from "#parsing/index.js";
 
 /**
  * OCR word item with text, confidence, and location polygon.

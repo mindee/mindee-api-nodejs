@@ -1,4 +1,4 @@
-import { Polygon } from "@/geometry/index.js";
+import { Polygon } from "#geometry/index.js";
 
 // 90° rectangle, overlaps polygonB
 export const polygonA = new Polygon(

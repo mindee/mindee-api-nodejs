@@ -1,7 +1,7 @@
-import { MindeeError } from "@/errors/index.js";
-import { errorHandler } from "@/errors/handler.js";
-import { StringDict } from "@/parsing/stringDict.js";
-import { BaseHttpResponse } from "@/http/index.js";
+import { MindeeError } from "#errors/index.js";
+import { errorHandler } from "#errors/handler.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { BaseHttpResponse } from "#http/index.js";
 
 const HTML_ERROR_PATTERNS: ReadonlyArray<[string, StringDict]> = [
   ["Maximum pdf pages", { message: "TooManyPages", details: "Maximum amount of pdf pages reached." }],

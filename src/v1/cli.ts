@@ -1,5 +1,5 @@
-import { PageOptions, PageOptionsOperation, PathInput } from "@/input/index.js";
-import { Document, Inference, StringDict } from "@/v1/parsing/common/index.js";
+import { PageOptions, PageOptionsOperation, PathInput } from "#input/index.js";
+import { Document, Inference, StringDict } from "#v1/parsing/common/index.js";
 import { Command, Option, OptionValues } from "commander";
 import * as console from "node:console";
 import { Client, PredictOptions } from "./client.js";

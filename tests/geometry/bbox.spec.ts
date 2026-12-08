@@ -5,7 +5,7 @@ import {
   BoundingBox,
   getBbox,
   getBoundingBox
-} from "@/geometry/index.js";
+} from "#geometry/index.js";
 import { polygonA, polygonB, polygonC } from "./constants.js";
 
 describe("Geometry functions - BBox", () => {

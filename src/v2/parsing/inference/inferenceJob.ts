@@ -1,4 +1,4 @@
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 
 export class InferenceJob {
   /**

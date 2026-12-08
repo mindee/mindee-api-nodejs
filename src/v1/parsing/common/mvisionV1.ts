@@ -1,5 +1,5 @@
-import { Word } from "@/v1/parsing/standard/index.js";
-import { StringDict } from "@/parsing/stringDict.js";
+import { Word } from "#v1/parsing/standard/index.js";
+import { StringDict } from "#parsing/stringDict.js";
 import { OcrPage } from "./ocrPage.js";
 
 export class MvisionV1 {

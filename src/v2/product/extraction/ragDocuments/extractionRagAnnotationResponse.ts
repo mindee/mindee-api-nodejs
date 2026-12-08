@@ -1,6 +1,6 @@
-import { BaseRagAnnotationResponse } from "@/v2/parsing/baseRagAnnotationResponse.js";
+import { BaseRagAnnotationResponse } from "#v2/parsing/baseRagAnnotationResponse.js";
 import { RagAnnotation } from "./ragAnnotation.js";
-import { parseDate, StringDict } from "@/parsing/index.js";
+import { parseDate, StringDict } from "#parsing/index.js";
 
 /**
  * Response for a RAG document.

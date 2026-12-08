@@ -2,15 +2,15 @@
 // @ts-ignore
 import type * as pdfLibTypes from "@cantoo/pdf-lib";
 
-import { MindeeError } from "@/errors/index.js";
-import { createPdfFromInputSource } from "@/pdf/pdfOperation.js";
-import { Polygon } from "@/geometry/index.js";
-import { MultiReceiptsDetectorV1 } from "@/v1/product/index.js";
-import { ExtractedMultiReceiptImage } from "@/v1/extraction/index.js";
-import { LocalInputSource } from "@/input/index.js";
-import { extractFromPage } from "@/image/index.js";
-import { PositionField } from "@/v1/parsing/standard/index.js";
-import { loadOptionalDependency } from "@/dependency/index.js";
+import { MindeeError } from "#errors/index.js";
+import { createPdfFromInputSource } from "#pdf/pdfOperation.js";
+import { Polygon } from "#geometry/index.js";
+import { MultiReceiptsDetectorV1 } from "#v1/product/index.js";
+import { ExtractedMultiReceiptImage } from "#v1/extraction/index.js";
+import { LocalInputSource } from "#input/index.js";
+import { extractFromPage } from "#image/index.js";
+import { PositionField } from "#v1/parsing/standard/index.js";
+import { loadOptionalDependency } from "#dependency/index.js";
 
 let pdfLib: typeof pdfLibTypes | null = null;
 

@@ -2,8 +2,8 @@ import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import path from "node:path";
 import * as fs from "node:fs/promises";
-import { AsyncPredictResponse } from "@/v1/index.js";
-import { InternationalIdV2 } from "@/v1/product/index.js";
+import { AsyncPredictResponse } from "#v1/index.js";
+import { InternationalIdV2 } from "#v1/product/index.js";
 import { RESOURCE_PATH } from "../../index.js";
 
 const fullTextOcrDir = path.join(RESOURCE_PATH, "v1/extras/full_text_ocr");

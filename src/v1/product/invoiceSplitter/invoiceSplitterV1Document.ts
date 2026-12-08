@@ -2,7 +2,7 @@ import {
   Prediction,
   StringDict,
   cleanOutString,lineSeparator,
-} from "@/v1/parsing/common/index.js";
+} from "#v1/parsing/common/index.js";
 import { InvoiceSplitterV1InvoicePageGroup } from "./invoiceSplitterV1InvoicePageGroup.js";
 
 

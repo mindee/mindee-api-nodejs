@@ -1,6 +1,6 @@
-import { StringDict } from "@/parsing/index.js";
-import { BaseSearchResponse } from "@/v2/parsing/search/index.js";
-import { SearchRagDocuments } from "@/v2/parsing/search/searchRagDocuments.js";
+import { StringDict } from "#parsing/index.js";
+import { BaseSearchResponse } from "#v2/parsing/search/index.js";
+import { SearchRagDocuments } from "#v2/parsing/search/searchRagDocuments.js";
 
 /**
  * RAG Documents search response.

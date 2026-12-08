@@ -1,8 +1,8 @@
 /**
  * Factory helper.
  */
-import { StringDict } from "@/parsing/stringDict.js";
-import { MindeeDeserializationError } from "@/errors/index.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { MindeeDeserializationError } from "#errors/index.js";
 import { ListField } from "./listField.js";
 import { ObjectField } from "./objectField.js";
 import { SimpleField } from "./simpleField.js";

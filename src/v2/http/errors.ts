@@ -1,5 +1,5 @@
-import { ErrorDetails, ErrorItem, ErrorResponse } from "@/v2/parsing/index.js";
-import { MindeeError } from "@/errors/index.js";
+import { ErrorDetails, ErrorItem, ErrorResponse } from "#v2/parsing/index.js";
+import { MindeeError } from "#errors/index.js";
 
 /**
  * HTTP error returned by the API.

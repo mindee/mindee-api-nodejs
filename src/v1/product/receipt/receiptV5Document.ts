@@ -2,7 +2,7 @@ import {
   Prediction,
   StringDict,
   cleanOutString,lineSeparator,
-} from "@/v1/parsing/common/index.js";
+} from "#v1/parsing/common/index.js";
 import { ReceiptV5LineItem } from "./receiptV5LineItem.js";
 import {
   AmountField,
@@ -12,7 +12,7 @@ import {
   LocaleField,
   StringField,
   Taxes,
-} from "@/v1/parsing/standard/index.js";
+} from "#v1/parsing/standard/index.js";
 
 /**
  * Receipt API version 5.4 document data.

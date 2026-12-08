@@ -1,4 +1,4 @@
-import { Inference, StringDict, Page } from "@/v1/parsing/common/index.js";
+import { Inference, StringDict, Page } from "#v1/parsing/common/index.js";
 import { MultiReceiptsDetectorV1Document } from "./multiReceiptsDetectorV1Document.js";
 
 /**

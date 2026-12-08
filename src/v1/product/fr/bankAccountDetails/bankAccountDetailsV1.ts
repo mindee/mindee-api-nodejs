@@ -1,4 +1,4 @@
-import { Inference, StringDict, Page } from "@/v1/parsing/common/index.js";
+import { Inference, StringDict, Page } from "#v1/parsing/common/index.js";
 import { BankAccountDetailsV1Document } from "./bankAccountDetailsV1Document.js";
 
 /**

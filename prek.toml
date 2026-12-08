@@ -11,7 +11,7 @@ hooks = [
   {
     id = "typecheck",
     name = "Typecheck",
-    entry = "npx tsc -p tsconfig.test.json",
+    entry = "npx tsc -b ./tests/tsconfig.json",
     language = "system",
     pass_filenames = false,
     types = ["ts"],

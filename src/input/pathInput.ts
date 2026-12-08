@@ -2,7 +2,7 @@ import path from "node:path";
 import { promises as fs } from "node:fs";
 import { INPUT_TYPE_PATH } from "./inputSource.js";
 import { LocalInputSource } from "./localInputSource.js";
-import { logger } from "@/logger.js";
+import { logger } from "#logger.js";
 
 interface PathInputProps {
   inputPath: string;

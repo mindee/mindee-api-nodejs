@@ -1,9 +1,9 @@
 import { describe } from "node:test";
 import assert from "node:assert/strict";
-import { Client } from "@/v2/index.js";
+import { Client } from "#v2/index.js";
 import { beforeEach } from "node:test";
 import { it } from "node:test";
-import { RagDocumentSearch, RagDocumentSearchResponse } from "@/v2/search/index.js";
+import { RagDocumentSearch, RagDocumentSearchResponse } from "#v2/search/index.js";
 
 describe("MindeeV2 - Integration - RAG Document Search", { timeout: 120_000 }, () => {
   let client: Client;

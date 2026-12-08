@@ -1,6 +1,6 @@
-import { BaseSearch } from "@/v2/search/baseSearch.js";
-import { RagDocumentSearchParameters } from "@/v2/search/index.js";
-import { RagDocumentSearchResponse } from "@/v2/search/ragDocuments/ragDocumentSearchResponse.js";
+import { BaseSearch } from "#v2/search/baseSearch.js";
+import { RagDocumentSearchParameters } from "#v2/search/index.js";
+import { RagDocumentSearchResponse } from "#v2/search/ragDocuments/ragDocumentSearchResponse.js";
 
 /**
  * Search for RAG Documents.

@@ -2,11 +2,11 @@ import { after, before, describe, it } from "node:test";
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
-import { PathInput } from "@/input/index.js";
-import { compressImage } from "@/image/index.js";
-import { compressPdf } from "@/pdf/index.js";
-import { extractTextFromPdf } from "@/pdf/pdfUtils.js";
-import { logger } from "@/logger.js";
+import { PathInput } from "#input/index.js";
+import { compressImage } from "#image/index.js";
+import { compressPdf } from "#pdf/index.js";
+import { extractTextFromPdf } from "#pdf/pdfUtils.js";
+import { logger } from "#logger.js";
 import { RESOURCE_PATH, V1_PRODUCT_PATH } from "../index.js";
 import { hasAllOptionalDependencies } from "../helpers/optionalDeps.js";
 

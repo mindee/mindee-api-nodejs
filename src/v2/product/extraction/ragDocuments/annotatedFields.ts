@@ -1,8 +1,8 @@
 import { AnnotatedSimpleField } from "./annotatedSimpleField.js";
 import { AnnotatedObjectField } from "./annotatedObjectField.js";
 import { AnnotatedListField } from "./annotatedListField.js";
-import { StringDict } from "@/parsing/index.js";
-import { createAnnotatedField } from "@/v2/product/extraction/ragDocuments/fieldFactory.js";
+import { StringDict } from "#parsing/index.js";
+import { createAnnotatedField } from "#v2/product/extraction/ragDocuments/fieldFactory.js";
 
 /**
  * A dictionary of field names and their corresponding configured field types.

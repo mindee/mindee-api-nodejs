@@ -1,6 +1,6 @@
-import { StringDict } from "@/parsing/index.js";
-import { BaseSearchResponse } from "@/v2/parsing/search/baseSearchResponse.js";
-import { SearchModels } from "@/v2/parsing/search/searchModels.js";
+import { StringDict } from "#parsing/index.js";
+import { BaseSearchResponse } from "#v2/parsing/search/baseSearchResponse.js";
+import { SearchModels } from "#v2/parsing/search/searchModels.js";
 
 /**
  * Models search response.

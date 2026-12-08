@@ -1,8 +1,8 @@
 import { AnnotatedBaseField } from "./annotatedBaseField.js";
-import { StringDict } from "@/parsing/index.js";
+import { StringDict } from "#parsing/index.js";
 import { AnnotatedFields } from "./annotatedFields.js";
-import { AnnotatedSimpleField } from "@/v2/product/extraction/ragDocuments/annotatedSimpleField.js";
-import { AnnotatedListField } from "@/v2/product/extraction/ragDocuments/annotatedListField.js";
+import { AnnotatedSimpleField } from "#v2/product/extraction/ragDocuments/annotatedSimpleField.js";
+import { AnnotatedListField } from "#v2/product/extraction/ragDocuments/annotatedListField.js";
 
 /**
  * Field having a set of sub-fields.

@@ -4,12 +4,12 @@ import path from "node:path";
 import * as fs from "node:fs";
 import { fileURLToPath } from "node:url";
 
-import { Client, PathInput } from "@/index.js";
-import { ExtractedPdfs } from "@/pdf/index.js";
-import { Split } from "@/v2/product/split/index.js";
-import { Extraction, ExtractionResponse } from "@/v2/product/extraction/index.js";
+import { Client, PathInput } from "#index.js";
+import { ExtractedPdfs } from "#pdf/index.js";
+import { Split } from "#v2/product/split/index.js";
+import { Extraction, ExtractionResponse } from "#v2/product/extraction/index.js";
 import { V2_PRODUCT_PATH } from "../../index.js";
-import { SimpleField } from "@/v2/parsing/inference/field/index.js";
+import { SimpleField } from "#v2/parsing/inference/field/index.js";
 import { hasAllOptionalDependencies } from "../../helpers/optionalDeps.js";
 const dirname = path.dirname(fileURLToPath(import.meta.url));
 const OUTPUT_DIR = path.join(dirname, "output");

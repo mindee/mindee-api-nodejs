@@ -1,4 +1,4 @@
-import { StringDict } from "@/parsing/index.js";
+import { StringDict } from "#parsing/index.js";
 import { OcrPage } from "./ocrPage.js";
 
 /**

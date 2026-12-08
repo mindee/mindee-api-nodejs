@@ -7,7 +7,7 @@ import {
   PathInput,
   PageOptionsOperation,
   INPUT_TYPE_PATH,
-} from "@/input/index.js";
+} from "#input/index.js";
 import { RESOURCE_PATH } from "../index.js";
 import { hasAllOptionalDependencies } from "../helpers/optionalDeps.js";
 

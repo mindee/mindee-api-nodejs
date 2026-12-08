@@ -3,10 +3,10 @@ import assert from "node:assert";
 import path from "node:path";
 import { promises as fs } from "node:fs";
 import { createReadStream } from "node:fs";
-import { Client } from "@/v1/index.js";
-import { InvoiceV4 } from "@/v1/product/index.js";
+import { Client } from "#v1/index.js";
+import { InvoiceV4 } from "#v1/product/index.js";
 import { V1_PRODUCT_PATH } from "../../index.js";
-import { PathInput, Base64Input, BufferInput, BytesInput } from "@/index.js";
+import { PathInput, Base64Input, BufferInput, BytesInput } from "#index.js";
 
 describe("MindeeV1 - Integration - File Input", { timeout: 80_000 }, () => {
   let client: Client;

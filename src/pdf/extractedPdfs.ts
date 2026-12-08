@@ -1,4 +1,4 @@
-import { ExtractedPdf } from "@/pdf/extractedPdf.js";
+import { ExtractedPdf } from "#pdf/extractedPdf.js";
 
 /**
  * Collection of extracted PDF artifacts.

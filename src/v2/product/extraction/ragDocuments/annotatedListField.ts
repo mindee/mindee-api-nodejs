@@ -1,5 +1,5 @@
-import { MindeeDeserializationError } from "@/errors/index.js";
-import { StringDict } from "@/parsing/stringDict.js";
+import { MindeeDeserializationError } from "#errors/index.js";
+import { StringDict } from "#parsing/stringDict.js";
 import { AnnotatedBaseField } from "./annotatedBaseField.js";
 import { AnnotatedObjectField } from "./annotatedObjectField.js";
 import { AnnotatedSimpleField } from "./annotatedSimpleField.js";

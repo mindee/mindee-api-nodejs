@@ -1,9 +1,9 @@
-import { loadOptionalDependency } from "@/dependency/index.js";
-import { ExtractedImage } from "@/image/index.js";
-import { PathInput } from "@/index.js";
+import { loadOptionalDependency } from "#dependency/index.js";
+import { ExtractedImage } from "#image/index.js";
+import { PathInput } from "#index.js";
 
-import { LocalResponse } from "@/v2/parsing/index.js";
-import { CropResponse } from "@/v2/product/crop/cropResponse.js";
+import { LocalResponse } from "#v2/parsing/index.js";
+import { CropResponse } from "#v2/product/crop/cropResponse.js";
 import type * as pdfLibTypes from "@cantoo/pdf-lib";
 import assert from "node:assert/strict";
 import { before, describe, it } from "node:test";

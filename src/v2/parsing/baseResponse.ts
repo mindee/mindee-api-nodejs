@@ -1,5 +1,5 @@
-import { StringDict } from "@/parsing/stringDict.js";
-import { logger } from "@/logger.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { logger } from "#logger.js";
 
 /**
  * Base response contract for v2 product responses.

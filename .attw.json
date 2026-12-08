@@ -1,0 +1,7 @@
+{
+  "$schema": "https://arethetypeswrong.github.io/schema.json",
+  "profile": "esm-only",
+  "ignoreRules": [
+    "internal-resolution-error"
+  ]
+}

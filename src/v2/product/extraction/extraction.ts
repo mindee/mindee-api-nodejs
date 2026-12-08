@@ -1,6 +1,6 @@
 import { ExtractionResponse } from "./extractionResponse.js";
 import { ExtractionParameters } from "./params/index.js";
-import { BaseProduct } from "@/v2/product/baseProduct.js";
+import { BaseProduct } from "#v2/product/baseProduct.js";
 import {
   ExtractionRagAnnotationResponse
 } from "./ragDocuments/index.js";

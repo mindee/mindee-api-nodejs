@@ -1,5 +1,5 @@
-import { StringDict } from "@/parsing/stringDict.js";
-import { StringField } from "@/v1/parsing/standard/index.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { StringField } from "#v1/parsing/standard/index.js";
 import { GeneratedObjectField, isGeneratedObject } from "./generatedObject.js";
 
 export interface GeneratedListFieldConstructor {

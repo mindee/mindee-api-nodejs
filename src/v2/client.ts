@@ -1,19 +1,19 @@
-import { MindeeHttpErrorV2 } from "@/v2/http/index.js";
+import { MindeeHttpErrorV2 } from "#v2/http/index.js";
 import { setTimeout } from "node:timers/promises";
 import { Dispatcher } from "undici";
 
-import { InputSource } from "@/input/index.js";
-import { MindeeError } from "@/errors/index.js";
-import { errorHandler } from "@/errors/handler.js";
-import { LOG_LEVELS, logger } from "@/logger.js";
+import { InputSource } from "#input/index.js";
+import { MindeeError } from "#errors/index.js";
+import { errorHandler } from "#errors/handler.js";
+import { LOG_LEVELS, logger } from "#logger.js";
 import { JobResponse } from "./parsing/index.js";
 import { SearchResponse } from "./parsing/search/index.js";
 import { MindeeApiV2 } from "./http/mindeeApiV2.js";
 import { PollingOptions, PollingOptionsConstructor } from "./clientOptions/index.js";
-import { BaseProduct } from "@/v2/product/baseProduct.js";
-import { BaseSearch } from "@/v2/search/baseSearch.js";
-import { ModelSearch } from "@/v2/search/models/modelSearch.js";
-import { LocalInputSource } from "@/input/index.js";
+import { BaseProduct } from "#v2/product/baseProduct.js";
+import { BaseSearch } from "#v2/search/baseSearch.js";
+import { ModelSearch } from "#v2/search/models/modelSearch.js";
+import { LocalInputSource } from "#input/index.js";
 
 /**
  * Options for the V2 Mindee Client.

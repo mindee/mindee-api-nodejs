@@ -1,5 +1,5 @@
-import { ApiResponse } from "@/v1/parsing/common/apiResponse.js";
-import { StringDict } from "@/parsing/stringDict.js";
+import { ApiResponse } from "#v1/parsing/common/apiResponse.js";
+import { StringDict } from "#parsing/stringDict.js";
 
 /**
  * Wrapper for feedback response.

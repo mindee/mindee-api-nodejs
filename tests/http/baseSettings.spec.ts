@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { afterEach, describe, it } from "node:test";
 import { Agent, Dispatcher, getGlobalDispatcher, setGlobalDispatcher } from "undici";
-import { BaseSettings } from "@/http/baseSettings.js";
-import { UrlInput } from "@/input/index.js";
+import { BaseSettings } from "#http/baseSettings.js";
+import { UrlInput } from "#input/index.js";
 
 class TestSettings extends BaseSettings {
   constructor(dispatcher?: Dispatcher) {

@@ -1,7 +1,7 @@
 import { Buffer } from "node:buffer";
 import { INPUT_TYPE_BYTES } from "./inputSource.js";
 import { LocalInputSource } from "./localInputSource.js";
-import { logger } from "@/logger.js";
+import { logger } from "#logger.js";
 
 interface BytesInputProps {
   inputBytes: Uint8Array;

@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { MockAgent } from "undici";
-import { sendRequestAndReadResponse, RequestOptions } from "@/http/apiCore.js";
+import { sendRequestAndReadResponse, RequestOptions } from "#http/apiCore.js";
 
 const HOST = "api-core-host";
 const PATH = "/endiiiiives/will/always/love/you";

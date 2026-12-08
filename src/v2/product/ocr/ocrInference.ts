@@ -1,6 +1,6 @@
-import { StringDict } from "@/parsing/index.js";
-import { BaseInference } from "@/v2/parsing/inference/baseInference.js";
-import { OcrResult } from "@/v2/product/ocr/ocrResult.js";
+import { StringDict } from "#parsing/index.js";
+import { BaseInference } from "#v2/parsing/inference/baseInference.js";
+import { OcrResult } from "#v2/product/ocr/ocrResult.js";
 
 /**
  * Inference payload for OCR responses.

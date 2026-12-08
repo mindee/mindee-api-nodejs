@@ -1,5 +1,5 @@
-import { StringDict } from "@/parsing/index.js";
-import { BaseInference } from "@/v2/parsing/inference/baseInference.js";
+import { StringDict } from "#parsing/index.js";
+import { BaseInference } from "#v2/parsing/inference/baseInference.js";
 import { ClassificationResult } from "./classificationResult.js";
 
 /**

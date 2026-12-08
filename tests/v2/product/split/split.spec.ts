@@ -1,8 +1,8 @@
 import path from "node:path";
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { split } from "@/v2/product/index.js";
-import { ExtractionResponse } from "@/v2/product/index.js";
+import { split } from "#v2/product/index.js";
+import { ExtractionResponse } from "#v2/product/index.js";
 
 import { V2_PRODUCT_PATH } from "../../../index.js";
 import { loadV2Response } from "../utils.js";

@@ -1,4 +1,4 @@
-import { MindeeConfigurationError } from "@/errors/index.js";
+import { MindeeConfigurationError } from "#errors/index.js";
 
 /**
  * Constructor parameters for BaseAnnotationParameters and its subclasses.

@@ -1,6 +1,6 @@
 import { describe, it } from "node:test";
 import assert from "node:assert/strict";
-import { Point, getCentroid } from "@/geometry/index.js";
+import { Point, getCentroid } from "#geometry/index.js";
 import { polygonA, polygonB, polygonC } from "./constants.js";
 
 describe("Geometry functions - Polygon", () => {

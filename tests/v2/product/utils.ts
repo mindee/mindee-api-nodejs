@@ -1,5 +1,5 @@
-import { BaseResponse, ResponseConstructor } from "@/v2/parsing/index.js";
-import { LocalResponse } from "@/v2/index.js";
+import { BaseResponse, ResponseConstructor } from "#v2/parsing/index.js";
+import { LocalResponse } from "#v2/index.js";
 
 /**
  * Loads a V2 response from a local file.

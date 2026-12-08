@@ -1,5 +1,5 @@
-import { SearchModel } from "@/v2/parsing/search/searchModel.js";
-import { StringDict } from "@/parsing/index.js";
+import { SearchModel } from "#v2/parsing/search/searchModel.js";
+import { StringDict } from "#parsing/index.js";
 
 /**
  * List of search models.

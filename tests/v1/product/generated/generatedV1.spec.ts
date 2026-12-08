@@ -2,12 +2,12 @@ import path from "node:path";
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import { promises as fs } from "node:fs";
-import * as mindee from "@/index.js";
-import { Page } from "@/v1/index.js";
-import { GeneratedV1 } from "@/v1/product/index.js";
-import { GeneratedListField, GeneratedObjectField } from "@/v1/parsing/generated/index.js";
-import { GeneratedV1Page } from "@/v1/product/generated/generatedV1Page.js";
-import { StringField } from "@/v1/parsing/standard/index.js";
+import * as mindee from "#index.js";
+import { Page } from "#v1/index.js";
+import { GeneratedV1 } from "#v1/product/index.js";
+import { GeneratedListField, GeneratedObjectField } from "#v1/parsing/generated/index.js";
+import { GeneratedV1Page } from "#v1/product/generated/generatedV1Page.js";
+import { StringField } from "#v1/parsing/standard/index.js";
 import { V1_PRODUCT_PATH } from "../../../index.js";
 
 const dataPathInternationalId = {

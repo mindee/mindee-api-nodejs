@@ -1,7 +1,7 @@
-import { InferenceFields } from "@/v2/parsing/inference/field/index.js";
-import { StringDict } from "@/parsing/stringDict.js";
-import { RawText } from "@/v2/parsing/inference/field/rawText.js";
-import { RagMetadata } from "@/v2/parsing/inference/field/ragMetadata.js";
+import { InferenceFields } from "#v2/parsing/inference/field/index.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { RawText } from "#v2/parsing/inference/field/rawText.js";
+import { RagMetadata } from "#v2/parsing/inference/field/ragMetadata.js";
 
 /**
  * Extraction result payload containing fields and optional extras.

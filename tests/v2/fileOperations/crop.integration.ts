@@ -1,7 +1,7 @@
-import { Client, PathInput } from "@/index.js";
-import { SimpleField } from "@/v2/parsing/inference/field/index.js";
-import { Crop } from "@/v2/product/crop/index.js";
-import { Extraction, ExtractionResponse } from "@/v2/product/extraction/index.js";
+import { Client, PathInput } from "#index.js";
+import { SimpleField } from "#v2/parsing/inference/field/index.js";
+import { Crop } from "#v2/product/crop/index.js";
+import { Extraction, ExtractionResponse } from "#v2/product/extraction/index.js";
 import assert from "node:assert/strict";
 import * as fs from "node:fs";
 import path from "node:path";

@@ -1,6 +1,6 @@
-import { StringDict } from "@/parsing/stringDict.js";
-import { GeneratedListField, GeneratedObjectField, isGeneratedObject } from "@/v1/parsing/generated/index.js";
-import { StringField } from "@/v1/parsing/standard/index.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { GeneratedListField, GeneratedObjectField, isGeneratedObject } from "#v1/parsing/generated/index.js";
+import { StringField } from "#v1/parsing/standard/index.js";
 import { GeneratedV1Prediction } from "./generatedV1Prediction.js";
 
 /**

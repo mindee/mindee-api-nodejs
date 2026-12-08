@@ -1,7 +1,7 @@
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 import { ErrorItem } from "./errorItem.js";
 import { ErrorDetails } from "./errorDetails.js";
-import { BaseResponse } from "@/v2/parsing/baseResponse.js";
+import { BaseResponse } from "#v2/parsing/baseResponse.js";
 
 /**
  * Error response detailing a problem. The format adheres to RFC 9457.

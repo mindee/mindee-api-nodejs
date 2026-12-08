@@ -5,9 +5,9 @@ import {  request, Dispatcher } from "undici";
 import { URL } from "node:url";
 
 import { InputSource } from "./inputSource.js";
-import { logger } from "@/logger.js";
-import { MindeeInputSourceError } from "@/errors/index.js";
-import { resolveDefaultDispatcher } from "@/http/dispatcher.js";
+import { logger } from "#logger.js";
+import { MindeeInputSourceError } from "#errors/index.js";
+import { resolveDefaultDispatcher } from "#http/dispatcher.js";
 import { BytesInput } from "./bytesInput.js";
 
 /**

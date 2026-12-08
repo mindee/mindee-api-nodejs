@@ -1,5 +1,5 @@
-import { MindeeConfigurationError } from "@/errors/index.js";
-import { logger } from "@/logger.js";
+import { MindeeConfigurationError } from "#errors/index.js";
+import { logger } from "#logger.js";
 
 /**
  * Optional timer settings used by polling delays.

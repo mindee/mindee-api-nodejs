@@ -4,8 +4,8 @@ import { after, before, beforeEach, describe, it } from "node:test";
 import { MockAgent, Interceptable } from "undici";
 import fs from "node:fs/promises";
 
-import { Client, PathInput, product } from "@/index.js";
-import { MindeeHttpErrorV2 } from "@/v2/http/index.js";
+import { Client, PathInput, product } from "#index.js";
+import { MindeeHttpErrorV2 } from "#v2/http/index.js";
 import { RESOURCE_PATH, V2_RESOURCE_PATH } from "../../index.js";
 
 /**

@@ -2,10 +2,10 @@ import assert from "node:assert/strict";
 import { after, before, describe, it } from "node:test";
 import path from "node:path";
 import * as fs from "node:fs/promises";
-import { MultiReceiptsDetectorV1 } from "@/v1/product/index.js";
-import { extractReceipts } from "@/v1/extraction/index.js";
-import { PathInput } from "@/index.js";
-import { Document } from "@/v1/index.js";
+import { MultiReceiptsDetectorV1 } from "#v1/product/index.js";
+import { extractReceipts } from "#v1/extraction/index.js";
+import { PathInput } from "#index.js";
+import { Document } from "#v1/index.js";
 import { RESOURCE_PATH, V1_PRODUCT_PATH } from "../../index.js";
 import { hasAllOptionalDependencies } from "../../helpers/optionalDeps.js";
 

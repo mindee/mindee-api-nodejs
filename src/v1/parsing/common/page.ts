@@ -1,7 +1,7 @@
 import { CropperExtra, FullTextOcrExtra, ExtraField, Extras } from "./extras/index.js";
 import { OrientationField } from "./orientation.js";
 import { Prediction } from "./prediction.js";
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 
 
 /**

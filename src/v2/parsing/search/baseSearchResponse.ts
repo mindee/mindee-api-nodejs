@@ -1,5 +1,5 @@
-import { StringDict } from "@/parsing/index.js";
-import { BaseResponse } from "@/v2/parsing/baseResponse.js";
+import { StringDict } from "#parsing/index.js";
+import { BaseResponse } from "#v2/parsing/baseResponse.js";
 import { PaginationMetadata } from "./paginationMetadata.js";
 
 /**

@@ -1,5 +1,5 @@
 import { Buffer } from "node:buffer";
-import { MindeeInputSourceError } from "@/errors/index.js";
+import { MindeeInputSourceError } from "#errors/index.js";
 
 /**
  * @param {string} inputType - the type of input used in file ("base64", "path", "dummy").

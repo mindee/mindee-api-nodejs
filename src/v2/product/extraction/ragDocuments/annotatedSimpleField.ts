@@ -1,5 +1,5 @@
 import { AnnotatedBaseField } from "./annotatedBaseField.js";
-import { StringDict } from "@/parsing/index.js";
+import { StringDict } from "#parsing/index.js";
 
 /**
  * A SimpleField with additional configuration for annotation.

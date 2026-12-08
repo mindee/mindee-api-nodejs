@@ -2,9 +2,9 @@ import {
   compareOnX,
   compareOnY,
   isPointInPolygonY,
-} from "@/geometry/index.js";
-import { Word } from "@/v1/parsing/standard/index.js";
-import { StringDict } from "@/parsing/stringDict.js";
+} from "#geometry/index.js";
+import { Word } from "#v1/parsing/standard/index.js";
+import { StringDict } from "#parsing/stringDict.js";
 
 export class OcrPage {
   /**

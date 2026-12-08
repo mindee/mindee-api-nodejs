@@ -1,6 +1,6 @@
-import { StringDict } from "@/parsing/stringDict.js";
-import { PositionField } from "@/v1/parsing/standard/position.js";
-import { cleanOutString } from "@/v1/parsing/common/summaryHelper.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { PositionField } from "#v1/parsing/standard/position.js";
+import { cleanOutString } from "#v1/parsing/common/summaryHelper.js";
 import { ExtraField } from "./extras.js";
 
 /**

@@ -1,7 +1,7 @@
 import { CropperExtra, FullTextOcrExtra, ExtraField, Extras } from "./extras/index.js";
 import { Inference } from "./inference.js";
 import { Ocr } from "./ocr.js";
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 import { RAGExtra } from "./extras/ragExtra.js";
 
 /**

@@ -1,5 +1,5 @@
 import { ApiRequest } from "./apiRequest.js";
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 
 
 /** Base wrapper for API requests.

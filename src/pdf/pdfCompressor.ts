@@ -1,9 +1,9 @@
-import { logger } from "@/logger.js";
+import { logger } from "#logger.js";
 // eslint-disable-next-line @typescript-eslint/ban-ts-comment
 // @ts-ignore
 import type * as pdfLibTypes from "@cantoo/pdf-lib";
-import { compressImage } from "@/image/index.js";
-import { loadOptionalDependency } from "@/dependency/index.js";
+import { compressImage } from "#image/index.js";
+import { loadOptionalDependency } from "#dependency/index.js";
 import { ExtractedPdfInfo, extractTextFromPdf, hasSourceText, rasterizePage } from "./pdfUtils.js";
 
 let pdfLib: typeof pdfLibTypes | null = null;

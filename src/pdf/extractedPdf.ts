@@ -3,9 +3,9 @@ import path from "node:path";
 import { writeFileSync } from "node:fs";
 import { writeFile } from "node:fs/promises";
 
-import { BufferInput, MIMETYPES } from "@/input/index.js";
-import { MindeeError } from "@/errors/index.js";
-import { logger } from "@/logger.js";
+import { BufferInput, MIMETYPES } from "#input/index.js";
+import { MindeeError } from "#errors/index.js";
+import { logger } from "#logger.js";
 
 /**
  * Represents a PDF artifact produced by an extraction/splitting operation.

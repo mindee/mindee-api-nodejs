@@ -1,11 +1,11 @@
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 import { Page } from "./page.js";
 import type { Prediction } from "./prediction.js";
 import { Product } from "./product.js";
 import {
   CropperExtra, FullTextOcrExtra, ExtraField, Extras, RAGExtra
 } from "./extras/index.js";
-import { MindeeConfigurationError } from "@/errors/index.js";
+import { MindeeConfigurationError } from "#errors/index.js";
 
 /**
  * Generic base class for parsed v1 inference payloads.

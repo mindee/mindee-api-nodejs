@@ -1,27 +1,27 @@
 import { Dispatcher, FormData } from "undici";
 
 import { ApiSettings } from "./apiSettings.js";
-import { BaseProductParameters } from "@/v2/index.js";
+import { BaseProductParameters } from "#v2/index.js";
 import {
   BaseSearchParameters, BaseAnnotationParameters, BaseRagDocumentUploadParameters
-} from "@/v2/clientOptions/index.js";
+} from "#v2/clientOptions/index.js";
 import {
   BaseResponse,
   ErrorResponse,
   ResponseConstructor,
   JobResponse,
-} from "@/v2/parsing/index.js";
+} from "#v2/parsing/index.js";
 import {
   sendRequestAndReadResponse,
   BaseHttpResponse,
   RequestOptions
-} from "@/http/apiCore.js";
-import { InputSource, LocalInputSource, UrlInput } from "@/input/index.js";
-import { MindeeDeserializationError, MindeeError } from "@/errors/index.js";
+} from "#http/apiCore.js";
+import { InputSource, LocalInputSource, UrlInput } from "#input/index.js";
+import { MindeeDeserializationError, MindeeError } from "#errors/index.js";
 import { MindeeHttpErrorV2 } from "./errors.js";
-import { logger } from "@/logger.js";
-import { BaseProduct } from "@/v2/product/baseProduct.js";
-import { BaseSearch } from "@/v2/search/baseSearch.js";
+import { logger } from "#logger.js";
+import { BaseProduct } from "#v2/product/baseProduct.js";
+import { BaseSearch } from "#v2/search/baseSearch.js";
 
 /**
  * Mindee V2 API handler.

@@ -1,8 +1,8 @@
-import { StringDict } from "@/parsing/stringDict.js";
-import { CropItem } from "@/v2/product/crop/cropItem.js";
-import { LocalInputSource } from "@/input/index.js";
-import { extractMultipleCrops } from "@/v2/fileOperations/crop.js";
-import { ExtractedImages } from "@/image/extractedImages.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { CropItem } from "#v2/product/crop/cropItem.js";
+import { LocalInputSource } from "#input/index.js";
+import { extractMultipleCrops } from "#v2/fileOperations/crop.js";
+import { ExtractedImages } from "#image/extractedImages.js";
 
 /**
  * Crop section of a crop inference result.

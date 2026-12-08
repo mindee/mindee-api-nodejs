@@ -1,5 +1,5 @@
-import { StringDict } from "@/parsing/stringDict.js";
-import { Polygon } from "@/geometry/index.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { Polygon } from "#geometry/index.js";
 
 export interface PositionFieldConstructor {
   prediction: StringDict;

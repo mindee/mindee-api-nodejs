@@ -1,8 +1,8 @@
-import { StringDict } from "@/parsing/index.js";
-import { LocalInputSource } from "@/input/index.js";
-import { expandRange, extractMultipleSplits } from "@/v2/fileOperations/split.js";
-import { ExtractionResponse } from "@/v2/product/index.js";
-import { ExtractedPdf } from "@/pdf/index.js";
+import { StringDict } from "#parsing/index.js";
+import { LocalInputSource } from "#input/index.js";
+import { expandRange, extractMultipleSplits } from "#v2/fileOperations/split.js";
+import { ExtractionResponse } from "#v2/product/index.js";
+import { ExtractedPdf } from "#pdf/index.js";
 
 /**
  * Split inference result.

@@ -1,6 +1,6 @@
-import { Prediction, cleanOutString } from "@/v1/parsing/common/index.js";
-import { GeneratedListField, GeneratedObjectField } from "@/v1/parsing/generated/index.js";
-import { StringField } from "@/v1/parsing/standard/index.js";
+import { Prediction, cleanOutString } from "#v1/parsing/common/index.js";
+import { GeneratedListField, GeneratedObjectField } from "#v1/parsing/generated/index.js";
+import { StringField } from "#v1/parsing/standard/index.js";
 
 
 /**

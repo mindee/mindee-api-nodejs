@@ -2,8 +2,8 @@ import path from "node:path";
 import assert from "node:assert/strict";
 import { describe, it, beforeEach } from "node:test";
 import { V2_PRODUCT_PATH } from "../../../index.js";
-import { Client, PathInput } from "@/index.js";
-import { Extraction } from "@/v2/product/index.js";
+import { Client, PathInput } from "#index.js";
+import { Extraction } from "#v2/product/index.js";
 
 
 describe("MindeeV2 - Extraction RagDocuments", { timeout: 180_000 }, () => {

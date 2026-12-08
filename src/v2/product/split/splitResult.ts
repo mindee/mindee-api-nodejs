@@ -1,8 +1,8 @@
 import { SplitRange } from "./splitRange.js";
-import { StringDict } from "@/parsing/index.js";
-import { LocalInputSource } from "@/input/index.js";
-import { ExtractedPdfs } from "@/pdf/index.js";
-import { extractMultipleSplits, expandRange } from "@/v2/fileOperations/split.js";
+import { StringDict } from "#parsing/index.js";
+import { LocalInputSource } from "#input/index.js";
+import { ExtractedPdfs } from "#pdf/index.js";
+import { extractMultipleSplits, expandRange } from "#v2/fileOperations/split.js";
 
 /**
  * Split result info.

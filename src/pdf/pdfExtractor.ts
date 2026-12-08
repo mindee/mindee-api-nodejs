@@ -3,13 +3,13 @@ import path from "node:path";
 // @ts-ignore
 import type * as pdfLibTypes from "@cantoo/pdf-lib";
 
-import { LocalInputSource, PageOptions, PageOptionsOperation, PathInput } from "@/input/index.js";
-import { logger } from "@/logger.js";
-import { loadOptionalDependency } from "@/dependency/index.js";
-import { MindeeInputSourceError, MindeePdfError } from "@/errors/index.js";
-import { ExtractedPdf } from "@/pdf/extractedPdf.js";
-import { ExtractedPdfs } from "@/pdf/extractedPdfs.js";
-import { createPdfFromInputSource, extractPages } from "@/pdf/pdfOperation.js";
+import { LocalInputSource, PageOptions, PageOptionsOperation, PathInput } from "#input/index.js";
+import { logger } from "#logger.js";
+import { loadOptionalDependency } from "#dependency/index.js";
+import { MindeeInputSourceError, MindeePdfError } from "#errors/index.js";
+import { ExtractedPdf } from "#pdf/extractedPdf.js";
+import { ExtractedPdfs } from "#pdf/extractedPdfs.js";
+import { createPdfFromInputSource, extractPages } from "#pdf/pdfOperation.js";
 
 let pdfLib: typeof pdfLibTypes | null = null;
 

@@ -1,7 +1,7 @@
-import { LocalInputSource, PathInput } from "@/input/index.js";
-import { extractReceipts } from "@/v1/extraction/index.js";
-import { Client } from "@/v1/index.js";
-import { MultiReceiptsDetectorV1, ReceiptV5 } from "@/v1/product/index.js";
+import { LocalInputSource, PathInput } from "#input/index.js";
+import { extractReceipts } from "#v1/extraction/index.js";
+import { Client } from "#v1/index.js";
+import { MultiReceiptsDetectorV1, ReceiptV5 } from "#v1/product/index.js";
 import assert from "node:assert/strict";
 import { before, describe, it } from "node:test";
 import { setTimeout } from "node:timers/promises";

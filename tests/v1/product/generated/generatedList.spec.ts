@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { GeneratedListField } from "@/v1/parsing/generated/index.js";
+import { GeneratedListField } from "#v1/parsing/generated/index.js";
 
 describe("Generated List Field Objects", async () => {
   it("should properly format floats.", async () => {

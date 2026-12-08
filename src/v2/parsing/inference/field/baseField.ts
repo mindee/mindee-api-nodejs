@@ -1,5 +1,5 @@
 import { FieldConfidence } from "./fieldConfidence.js";
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 import { FieldLocation } from "./fieldLocation.js";
 
 export abstract class BaseField {

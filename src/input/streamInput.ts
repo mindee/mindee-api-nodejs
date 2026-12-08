@@ -2,8 +2,8 @@ import { Buffer } from "node:buffer";
 import { Readable } from "node:stream";
 import { LocalInputSource } from "./localInputSource.js";
 import { INPUT_TYPE_STREAM } from "./inputSource.js";
-import { logger } from "@/logger.js";
-import { MindeeInputSourceError } from "@/errors/index.js";
+import { logger } from "#logger.js";
+import { MindeeInputSourceError } from "#errors/index.js";
 
 interface StreamInputProps {
   inputStream: Readable;

@@ -7,9 +7,9 @@ import type * as pdfJsExtractTypes from "pdf.js-extract";
 // @ts-ignore
 import type * as popplerTypes from "node-poppler";
 
-import { MindeePdfError } from "@/errors/index.js";
-import { loadOptionalDependency } from "@/dependency/index.js";
-import { logger } from "@/logger.js";
+import { MindeePdfError } from "#errors/index.js";
+import { loadOptionalDependency } from "#dependency/index.js";
+import { logger } from "#logger.js";
 
 
 export interface PageTextInfo {

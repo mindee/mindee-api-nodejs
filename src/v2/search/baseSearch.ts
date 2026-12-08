@@ -1,5 +1,5 @@
-import { ResponseConstructor } from "@/v2/parsing/index.js";
-import { BaseSearchParameters } from "@/v2/clientOptions/index.js";
+import { ResponseConstructor } from "#v2/parsing/index.js";
+import { BaseSearchParameters } from "#v2/clientOptions/index.js";
 
 /**
  * Base class for all V2 search definitions.

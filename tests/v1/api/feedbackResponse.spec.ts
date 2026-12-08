@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import path from "node:path";
 import * as fs from "node:fs/promises";
-import { FeedbackResponse } from "@/v1/parsing/common/index.js";
+import { FeedbackResponse } from "#v1/parsing/common/index.js";
 import { V1_PRODUCT_PATH } from "../../index.js";
 
 describe("MindeeV1 - Feedback response", () => {

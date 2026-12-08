@@ -1,5 +1,5 @@
-import { MindeeConfigurationError } from "@/errors/index.js";
-import { BaseSearchParameters, BaseSearchParametersConstructor } from "@/v2/clientOptions/baseSearchParameters.js";
+import { MindeeConfigurationError } from "#errors/index.js";
+import { BaseSearchParameters, BaseSearchParametersConstructor } from "#v2/clientOptions/baseSearchParameters.js";
 
 /**
  * Constructor parameters for RagDocumentSearchParameters.

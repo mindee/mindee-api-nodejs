@@ -1,5 +1,5 @@
-import { BaseResponse } from "@/v2/parsing/baseResponse.js";
-import { StringDict } from "@/parsing/stringDict.js";
+import { BaseResponse } from "#v2/parsing/baseResponse.js";
+import { StringDict } from "#parsing/stringDict.js";
 import { Job } from "./job.js";
 
 /**
