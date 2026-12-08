@@ -1,5 +1,5 @@
-import { InputSource, PageOptions, LocalInputSource } from "@/input/index.js";
-import { ApiSettingsV1 } from "@/v1/http/apiSettingsV1.js";
+import { InputSource, PageOptions, LocalInputSource } from "#input/index.js";
+import { ApiSettingsV1 } from "#v1/http/apiSettingsV1.js";
 
 export abstract class BaseEndpoint {
   /**

@@ -1,4 +1,4 @@
-import { floatToString, StringDict } from "@/v1/parsing/common/index.js";
+import { floatToString, StringDict } from "#v1/parsing/common/index.js";
 import { Field } from "./field.js";
 import { BaseFieldConstructor } from "./base.js";
 

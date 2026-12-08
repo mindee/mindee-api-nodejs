@@ -1,6 +1,6 @@
-import { parseDate, StringDict } from "@/parsing/index.js";
-import { ErrorResponse } from "@/v2/index.js";
-import { BaseResponse } from "@/v2/parsing/baseResponse.js";
+import { parseDate, StringDict } from "#parsing/index.js";
+import { ErrorResponse } from "#v2/index.js";
+import { BaseResponse } from "#v2/parsing/baseResponse.js";
 
 /**
  * Webhook payload returned when an inference fails before producing a result.

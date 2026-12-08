@@ -1,4 +1,4 @@
-import { InputSource, PageOptions } from "@/input/index.js";
+import { InputSource, PageOptions } from "#input/index.js";
 
 interface HTTPParams {
   /**

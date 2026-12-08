@@ -2,9 +2,9 @@ import {
   Prediction,
   StringDict,
   cleanOutString,
-} from "@/v1/parsing/common/index.js";
+} from "#v1/parsing/common/index.js";
 import { BankAccountDetailsV2Bban } from "./bankAccountDetailsV2Bban.js";
-import { StringField } from "@/v1/parsing/standard/index.js";
+import { StringField } from "#v1/parsing/standard/index.js";
 
 /**
  * Bank Account Details API version 2.0 document data.

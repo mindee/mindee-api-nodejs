@@ -1,6 +1,6 @@
-import { logger } from "@/logger.js";
-import { BaseSettings, MindeeApiConstructorProps } from "@/http/baseSettings.js";
-import { MindeeConfigurationError } from "@/errors/index.js";
+import { logger } from "#logger.js";
+import { BaseSettings, MindeeApiConstructorProps } from "#http/baseSettings.js";
+import { MindeeConfigurationError } from "#errors/index.js";
 
 /**
  * Default account owner for built-in v1 APIs.

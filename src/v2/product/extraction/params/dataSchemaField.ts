@@ -1,4 +1,4 @@
-import { StringDict } from "@/parsing/index.js";
+import { StringDict } from "#parsing/index.js";
 
 /**
  * JSON payload for a single data schema field definition.

@@ -2,10 +2,10 @@ import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import path from "node:path";
 import * as fs from "node:fs/promises";
-import { AsyncPredictResponse } from "@/v1/index.js";
-import { StringDict } from "@/v1/parsing/common/index.js";
-import { InvoiceSplitterV1 } from "@/v1/product/index.js";
-import { cleanRequestData, isValidAsyncResponse } from "@/http/index.js";
+import { AsyncPredictResponse } from "#v1/index.js";
+import { StringDict } from "#v1/parsing/common/index.js";
+import { InvoiceSplitterV1 } from "#v1/product/index.js";
+import { cleanRequestData, isValidAsyncResponse } from "#http/index.js";
 import { RESOURCE_PATH } from "../../index.js";
 
 describe("MindeeV1 - Asynchronous API predict response", () => {

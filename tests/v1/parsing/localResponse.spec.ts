@@ -2,8 +2,8 @@ import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import * as fs from "node:fs/promises";
 import path from "node:path";
-import { AsyncPredictResponse, LocalResponse, PredictResponse } from "@/v1/index.js";
-import { InternationalIdV2, InvoiceV4, MultiReceiptsDetectorV1 } from "@/v1/product/index.js";
+import { AsyncPredictResponse, LocalResponse, PredictResponse } from "#v1/index.js";
+import { InternationalIdV2, InvoiceV4, MultiReceiptsDetectorV1 } from "#v1/product/index.js";
 import { V1_RESOURCE_PATH, V1_PRODUCT_PATH } from "../../index.js";
 
 const signature: string = "5ed1673e34421217a5dbfcad905ee62261a3dd66c442f3edd19302072bbf70d0";

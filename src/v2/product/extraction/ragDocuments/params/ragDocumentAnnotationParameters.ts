@@ -1,6 +1,6 @@
-import { BaseAnnotationParameters } from "@/v2/clientOptions/baseAnnotationParameters.js";
-import { RagAnnotation } from "@/v2/product/extraction/ragDocuments/ragAnnotation.js";
-import { BaseAnnotationParametersConstructor } from "@/v2/clientOptions/baseAnnotationParameters.js";
+import { BaseAnnotationParameters } from "#v2/clientOptions/baseAnnotationParameters.js";
+import { RagAnnotation } from "#v2/product/extraction/ragDocuments/ragAnnotation.js";
+import { BaseAnnotationParametersConstructor } from "#v2/clientOptions/baseAnnotationParameters.js";
 
 /**
  * Annotation parameters for RAG documents.

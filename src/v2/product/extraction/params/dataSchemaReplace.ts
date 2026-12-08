@@ -1,6 +1,6 @@
-import { StringDict } from "@/parsing/index.js";
+import { StringDict } from "#parsing/index.js";
 import { DataSchemaField, DataSchemaFieldJson } from "./dataSchemaField.js";
-import { MindeeError } from "@/errors/index.js";
+import { MindeeError } from "#errors/index.js";
 
 /**
  * JSON payload for replacement data schema options.

@@ -1,9 +1,9 @@
-import { FieldLocation } from "@/v2/parsing/inference/field/index.js";
-import { StringDict } from "@/parsing/index.js";
-import { LocalInputSource } from "@/input/index.js";
-import { extractSingleCrop } from "@/v2/fileOperations/crop.js";
-import { ExtractedImage } from "@/image/index.js";
-import { ExtractionResponse } from "@/v2/product/index.js";
+import { FieldLocation } from "#v2/parsing/inference/field/index.js";
+import { StringDict } from "#parsing/index.js";
+import { LocalInputSource } from "#input/index.js";
+import { extractSingleCrop } from "#v2/fileOperations/crop.js";
+import { ExtractedImage } from "#image/index.js";
+import { ExtractionResponse } from "#v2/product/index.js";
 
 /**
  * Single crop detection returned by the crop product.

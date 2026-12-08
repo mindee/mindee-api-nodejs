@@ -1,4 +1,4 @@
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 import type { ListField } from "./listField.js";
 import type { ObjectField } from "./objectField.js";
 import type { SimpleField } from "./simpleField.js";

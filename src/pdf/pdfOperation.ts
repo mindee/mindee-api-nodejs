@@ -2,12 +2,12 @@
 // @ts-ignore
 import type * as pdfLibTypes from "@cantoo/pdf-lib";
 
-import { errorHandler } from "@/errors/handler.js";
-import { PageOptions, PageOptionsOperation } from "@/input/pageOptions.js";
-import { MindeeError, MindeeInputSourceError } from "@/errors/index.js";
-import { logger } from "@/logger.js";
-import { loadOptionalDependency } from "@/dependency/index.js";
-import { LocalInputSource } from "@/input/index.js";
+import { errorHandler } from "#errors/handler.js";
+import { PageOptions, PageOptionsOperation } from "#input/pageOptions.js";
+import { MindeeError, MindeeInputSourceError } from "#errors/index.js";
+import { logger } from "#logger.js";
+import { loadOptionalDependency } from "#dependency/index.js";
+import { LocalInputSource } from "#input/index.js";
 
 let pdfLib: typeof pdfLibTypes | null = null;
 

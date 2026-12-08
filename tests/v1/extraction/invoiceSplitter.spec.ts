@@ -2,10 +2,10 @@ import assert from "node:assert/strict";
 import { describe, it } from "node:test";
 import path from "node:path";
 import * as fs from "node:fs/promises";
-import { Document } from "@/v1/index.js";
-import { InvoiceSplitterV1 } from "@/v1/product/index.js";
-import { extractInvoices } from "@/v1/extraction/index.js";
-import { PathInput } from "@/index.js";
+import { Document } from "#v1/index.js";
+import { InvoiceSplitterV1 } from "#v1/product/index.js";
+import { extractInvoices } from "#v1/extraction/index.js";
+import { PathInput } from "#index.js";
 import { V1_PRODUCT_PATH } from "../../index.js";
 import { hasAllOptionalDependencies } from "../../helpers/optionalDeps.js";
 

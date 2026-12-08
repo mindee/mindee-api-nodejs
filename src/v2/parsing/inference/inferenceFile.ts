@@ -1,4 +1,4 @@
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 
 /**
  * File metadata attached to a v2 inference.

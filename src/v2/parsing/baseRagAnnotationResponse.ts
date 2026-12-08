@@ -1,5 +1,5 @@
 import { BaseResponse } from "./baseResponse.js";
-import { StringDict, parseDate } from "@/parsing/index.js";
+import { StringDict, parseDate } from "#parsing/index.js";
 
 /**
  * Base class for all RAG document responses from the V2 API.

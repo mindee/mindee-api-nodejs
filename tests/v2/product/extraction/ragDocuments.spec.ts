@@ -6,10 +6,10 @@ import { promises as fs } from "node:fs";
 import { V2_PRODUCT_PATH } from "../../../index.js";
 import {
   ExtractionRagAnnotationResponse, RagAnnotation
-} from "@/v2/product/extraction/ragDocuments/index.js";
+} from "#v2/product/extraction/ragDocuments/index.js";
 import {
   RagDocumentUploadParameters, RagDocumentAnnotationParameters
-} from "@/v2/product/extraction/ragDocuments/params/index.js";
+} from "#v2/product/extraction/ragDocuments/params/index.js";
 
 /**
  * Init a response from a JSON file.

@@ -1,4 +1,4 @@
-import { ExtractedImage } from "@/image/index.js";
+import { ExtractedImage } from "#image/index.js";
 
 /**
  * Collection of extracted image artifacts.

@@ -1,4 +1,4 @@
-import { StringDict } from "@/parsing/index.js";
+import { StringDict } from "#parsing/index.js";
 
 /**
  * Information about a model's webhook.

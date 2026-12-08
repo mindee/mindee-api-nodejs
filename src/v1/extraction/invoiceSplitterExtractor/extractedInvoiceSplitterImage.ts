@@ -1,4 +1,4 @@
-import { ExtractedPdf } from "@/pdf/index.js";
+import { ExtractedPdf } from "#pdf/index.js";
 
 /**
  * Wrapper class for extracted invoice pages.

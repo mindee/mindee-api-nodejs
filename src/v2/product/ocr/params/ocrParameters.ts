@@ -1,5 +1,5 @@
-import { BaseProductParameters, BaseProductParametersConstructor } from "@/v2/clientOptions/baseProductParameters.js";
-import { logger } from "@/logger.js";
+import { BaseProductParameters, BaseProductParametersConstructor } from "#v2/clientOptions/baseProductParameters.js";
+import { logger } from "#logger.js";
 
 /**
  * Parameters for sending a file to a Raw Text (OCR) product.

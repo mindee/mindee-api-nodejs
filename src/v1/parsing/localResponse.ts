@@ -1,7 +1,7 @@
-import { BaseLocalResponse } from "@/parsing/baseLocalResponse.js";
-import { AsyncPredictResponse, Inference, PredictResponse } from "@/v1/index.js";
-import { StringDict } from "@/parsing/index.js";
-import { MindeeError } from "@/errors/index.js";
+import { BaseLocalResponse } from "#parsing/baseLocalResponse.js";
+import { AsyncPredictResponse, Inference, PredictResponse } from "#v1/index.js";
+import { StringDict } from "#parsing/index.js";
+import { MindeeError } from "#errors/index.js";
 
 /**
  * Local response loaded from a file.

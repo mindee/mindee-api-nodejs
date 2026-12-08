@@ -2,8 +2,8 @@ import { Buffer } from "node:buffer";
 import * as crypto from "node:crypto";
 import * as fs from "node:fs/promises";
 
-import { StringDict } from "@/parsing/stringDict.js";
-import { MindeeError } from "@/errors/index.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { MindeeError } from "#errors/index.js";
 
 /**
  * Local response loaded from a file.

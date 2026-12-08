@@ -1,4 +1,4 @@
-import { BaseField, BaseFieldConstructor } from "@/v1/parsing/standard/index.js";
+import { BaseField, BaseFieldConstructor } from "#v1/parsing/standard/index.js";
 
 interface OrientationFieldConstructor extends BaseFieldConstructor {
   pageId: number;

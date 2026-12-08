@@ -3,8 +3,8 @@ import { Buffer } from "node:buffer";
 // @ts-ignore
 import type * as SharpTypes from "sharp";
 
-import { loadOptionalDependency } from "@/dependency/index.js";
-import { MindeeImageError } from "@/errors/index.js";
+import { loadOptionalDependency } from "#dependency/index.js";
+import { MindeeImageError } from "#errors/index.js";
 
 
 /**

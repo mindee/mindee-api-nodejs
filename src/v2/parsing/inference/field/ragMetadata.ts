@@ -1,4 +1,4 @@
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 
 /**
  * Metadata about the RAG operation.

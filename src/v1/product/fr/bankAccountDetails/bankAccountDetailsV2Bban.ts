@@ -1,5 +1,5 @@
-import { StringDict } from "@/parsing/stringDict.js";
-import { Polygon } from "@/geometry/index.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { Polygon } from "#geometry/index.js";
 
 /**
  * Full extraction of BBAN, including: branch code, bank code, account and key.

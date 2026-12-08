@@ -1,4 +1,4 @@
-import { Inference, StringDict, Page } from "@/v1/parsing/common/index.js";
+import { Inference, StringDict, Page } from "#v1/parsing/common/index.js";
 import { IdCardV2Document } from "./idCardV2Document.js";
 import { IdCardV2Page } from "./idCardV2Page.js";
 

@@ -8,17 +8,17 @@ import {
   PathInput,
   UrlInput,
   Base64Input,
-} from "@/index.js";
+} from "#index.js";
 import {
   ExtractionInference,
   ExtractionParameters,
   ExtractionResponse,
-} from "@/v2/product/extraction/index.js";
-import { SimpleField } from "@/v2/parsing/inference/field/index.js";
-import { MindeeHttpErrorV2 } from "@/v2/http/index.js";
+} from "#v2/product/extraction/index.js";
+import { SimpleField } from "#v2/parsing/inference/field/index.js";
+import { MindeeHttpErrorV2 } from "#v2/http/index.js";
 import * as fs from "node:fs";
 import { RESOURCE_PATH, V2_PRODUCT_PATH } from "../../index.js";
-import { Extraction } from "@/v2/product/index.js";
+import { Extraction } from "#v2/product/index.js";
 
 /**
  * Check if an error is a MindeeHttpErrorV2.

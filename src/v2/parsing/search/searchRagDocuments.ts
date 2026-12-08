@@ -1,5 +1,5 @@
-import { SearchRagDocument } from "@/v2/parsing/search/searchRagDocument.js";
-import { StringDict } from "@/parsing/index.js";
+import { SearchRagDocument } from "#v2/parsing/search/searchRagDocument.js";
+import { StringDict } from "#parsing/index.js";
 
 /**
  * List of RAG documents.

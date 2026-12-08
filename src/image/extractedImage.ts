@@ -6,10 +6,10 @@ import path from "node:path";
 // @ts-ignore
 import type * as popplerTypes from "node-poppler";
 
-import { MindeeError } from "@/errors/index.js";
-import { BufferInput, MIMETYPES } from "@/input/index.js";
-import { logger } from "@/logger.js";
-import { loadOptionalDependency } from "@/dependency/index.js";
+import { MindeeError } from "#errors/index.js";
+import { BufferInput, MIMETYPES } from "#input/index.js";
+import { logger } from "#logger.js";
+import { loadOptionalDependency } from "#dependency/index.js";
 
 /**
  * Generic class for image extraction.

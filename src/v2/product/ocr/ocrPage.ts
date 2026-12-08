@@ -1,5 +1,5 @@
 import { OcrWord } from "./ocrWord.js";
-import { StringDict } from "@/parsing/index.js";
+import { StringDict } from "#parsing/index.js";
 
 /**
  * OCR payload for a single page.

@@ -12,8 +12,8 @@ describe(
     let modelId: string;
     let pdfBuffer: Buffer;
     let undici: typeof import("undici");
-    let mindee: typeof import("@/index.js");
-    let mindeeHttp: typeof import("@/v2/http/index.js");
+    let mindee: typeof import("#index.js");
+    let mindeeHttp: typeof import("#v2/http/index.js");
     let foreignDispatcher: import("undici").Dispatcher;
 
     before(async () => {
@@ -30,8 +30,8 @@ describe(
       pdfBuffer = Buffer.from(await response.arrayBuffer());
 
       undici = await import("undici");
-      mindee = await import("@/index.js");
-      mindeeHttp = await import("@/v2/http/index.js");
+      mindee = await import("#index.js");
+      mindeeHttp = await import("#v2/http/index.js");
 
       foreignDispatcher = undici.getGlobalDispatcher();
       assert.ok(

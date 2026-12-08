@@ -1,5 +1,5 @@
-import { StringDict } from "@/parsing/stringDict.js";
-import { BaseFieldConstructor, PositionField } from "@/v1/parsing/standard/index.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { BaseFieldConstructor, PositionField } from "#v1/parsing/standard/index.js";
 
 
 /**

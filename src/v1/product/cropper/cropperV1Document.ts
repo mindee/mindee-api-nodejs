@@ -1,4 +1,4 @@
-import { Prediction } from "@/v1/parsing/common/index.js";
+import { Prediction } from "#v1/parsing/common/index.js";
 
 
 /**

@@ -2,8 +2,8 @@ import {
   Prediction,
   StringDict,
   cleanOutString,
-} from "@/v1/parsing/common/index.js";
-import { StringField } from "@/v1/parsing/standard/index.js";
+} from "#v1/parsing/common/index.js";
+import { StringField } from "#v1/parsing/standard/index.js";
 
 /**
  * Bank Account Details API version 1.0 document data.

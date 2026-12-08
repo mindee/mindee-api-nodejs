@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import { ocr } from "@/v2/product/index.js";
+import { ocr } from "#v2/product/index.js";
 
 describe("MindeeV2 - OCR Parameters", () => {
   const modelIdValue = "test-model-id";

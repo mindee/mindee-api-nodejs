@@ -6,7 +6,7 @@ import {
   JobResponse,
   LocalResponse,
   ErrorResponse,
-} from "@/v2/index.js";
+} from "#v2/index.js";
 import { V2_RESOURCE_PATH } from "../../index.js";
 
 const jobPath = path.join(V2_RESOURCE_PATH, "job");

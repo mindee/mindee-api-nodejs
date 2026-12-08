@@ -1,9 +1,9 @@
-import { BaseProductParameters } from "@/v2/index.js";
+import { BaseProductParameters } from "#v2/index.js";
 import {
   ResponseConstructor, AnnotationResponseConstructor
-} from "@/v2/parsing/index.js";
-import { BaseAnnotationParameters } from "@/v2/clientOptions/index.js";
-import { BaseRagDocumentUploadParameters } from "@/v2/clientOptions/index.js";
+} from "#v2/parsing/index.js";
+import { BaseAnnotationParameters } from "#v2/clientOptions/index.js";
+import { BaseRagDocumentUploadParameters } from "#v2/clientOptions/index.js";
 
 /**
  * Base class for all V2 product definitions.

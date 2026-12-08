@@ -1,6 +1,6 @@
-import { ModelSearchParameters } from "@/v2/search/index.js";
-import { BaseSearch } from "@/v2/search/baseSearch.js";
-import { ModelSearchResponse } from "@/v2/search/models/modelSearchResponse.js";
+import { ModelSearchParameters } from "#v2/search/index.js";
+import { BaseSearch } from "#v2/search/baseSearch.js";
+import { ModelSearchResponse } from "#v2/search/models/modelSearchResponse.js";
 
 /**
  * Search for models within the organization linked to the API key.

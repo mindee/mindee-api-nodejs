@@ -1,5 +1,5 @@
-import { StringDict, cleanOutString } from "@/v1/parsing/common/index.js";
-import { ClassificationField } from "@/v1/parsing/standard/index.js";
+import { StringDict, cleanOutString } from "#v1/parsing/common/index.js";
+import { ClassificationField } from "#v1/parsing/standard/index.js";
 import { IdCardV2Document } from "./idCardV2Document.js";
 
 /**

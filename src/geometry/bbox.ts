@@ -1,4 +1,4 @@
-import { mergeBbox } from "@/geometry/boundingBoxUtils.js";
+import { mergeBbox } from "./boundingBoxUtils.js";
 
 /**
  * A simple bounding box defined by 4 coordinates: xMin, yMin, xMax, yMax

@@ -1,6 +1,6 @@
-import { StringDict } from "@/parsing/stringDict.js";
-import { MindeeError } from "@/errors/index.js";
-import { BaseLocalResponse } from "@/parsing/baseLocalResponse.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { MindeeError } from "#errors/index.js";
+import { BaseLocalResponse } from "#parsing/baseLocalResponse.js";
 import { BaseResponse } from "./baseResponse.js";
 
 /**

@@ -4,8 +4,8 @@
 // The Map's key is the command name as it will appear on the console.
 //
 
-import * as product from "@/v1/product/index.js";
-import { Inference, StringDict } from "@/v1/parsing/common/index.js";
+import * as product from "#v1/product/index.js";
+import { Inference, StringDict } from "#v1/parsing/common/index.js";
 
 export const COMMAND_GENERATED = "generated";
 

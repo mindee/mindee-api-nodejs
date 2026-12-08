@@ -1,3 +1,6 @@
+## Version Support
+- No effort is made to support Node.js versions older than `20.1`, and no guarantees are provided.
+
 ## Code Converting
 - When given code in another language for conversion, keep the original's overall naming for class, variable, and function names.
   Only adjust as needed to conform to TypeScript conventions, ex `my_method` becomes `myMethod`, `MyMethodAsync` (C#) becomes `myMethod`.

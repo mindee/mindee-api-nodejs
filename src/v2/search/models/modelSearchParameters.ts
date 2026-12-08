@@ -1,4 +1,4 @@
-import { BaseSearchParameters, BaseSearchParametersConstructor } from "@/v2/clientOptions/baseSearchParameters.js";
+import { BaseSearchParameters, BaseSearchParametersConstructor } from "#v2/clientOptions/baseSearchParameters.js";
 
 /**
  * Constructor parameters for ModelSearchParameters.

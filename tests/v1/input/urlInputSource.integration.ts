@@ -1,8 +1,8 @@
 import { describe, it } from "node:test";
 import assert from "node:assert";
-import { UrlInput } from "@/index.js";
-import { Client } from "@/v1/index.js";
-import { InvoiceV4 } from "@/v1/product/index.js";
+import { UrlInput } from "#index.js";
+import { Client } from "#v1/index.js";
+import { InvoiceV4 } from "#v1/product/index.js";
 import { beforeEach } from "node:test";
 
 describe("MindeeV1 - Integration - URL Input", { timeout: 80_000 }, () => {

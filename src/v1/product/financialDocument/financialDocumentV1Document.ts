@@ -2,7 +2,7 @@ import {
   Prediction,
   StringDict,
   cleanOutString,lineSeparator,
-} from "@/v1/parsing/common/index.js";
+} from "#v1/parsing/common/index.js";
 import { FinancialDocumentV1LineItem } from "./financialDocumentV1LineItem.js";
 import {
   AddressField,
@@ -14,7 +14,7 @@ import {
   PaymentDetailsField,
   StringField,
   Taxes,
-} from "@/v1/parsing/standard/index.js";
+} from "#v1/parsing/standard/index.js";
 
 /**
  * Financial Document API version 1.14 document data.

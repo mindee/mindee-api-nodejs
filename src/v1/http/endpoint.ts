@@ -1,18 +1,18 @@
 import { URLSearchParams } from "node:url";
 import { FormData } from "undici";
 
-import { InputSource, LocalInputSource } from "@/input/index.js";
-import { StringDict } from "@/parsing/stringDict.js";
+import { InputSource, LocalInputSource } from "#input/index.js";
+import { StringDict } from "#parsing/stringDict.js";
 import {
   sendRequestAndReadResponse,
   BaseHttpResponse,
   RequestOptions,
-} from "@/http/apiCore.js";
+} from "#http/apiCore.js";
 import { ApiSettingsV1 } from "./apiSettingsV1.js";
 import { handleError } from "./errors.js";
 import { PredictParams } from "./httpParams.js";
 import { isValidAsyncResponse, isValidSyncResponse } from "./responseValidation.js";
-import { BaseEndpoint } from "@/v1/http/baseEndpoint.js";
+import { BaseEndpoint } from "#v1/http/baseEndpoint.js";
 
 /**
  * Endpoint for a product (OTS or Custom).

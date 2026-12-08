@@ -1,10 +1,10 @@
-import { LocalInputSource } from "@/input/index.js";
-import { CropItem } from "@/v2/product/crop/index.js";
-import { MindeeError } from "@/errors/index.js";
-import { extractImagesFromPolygon } from "@/image/imageExtractor.js";
-import { Polygon } from "@/geometry/index.js";
-import { ExtractedImage, ExtractedImages } from "@/image/index.js";
-import { logger } from "@/logger.js";
+import { LocalInputSource } from "#input/index.js";
+import { CropItem } from "#v2/product/crop/index.js";
+import { MindeeError } from "#errors/index.js";
+import { extractImagesFromPolygon } from "#image/imageExtractor.js";
+import { Polygon } from "#geometry/index.js";
+import { ExtractedImage, ExtractedImages } from "#image/index.js";
+import { logger } from "#logger.js";
 
 
 /**

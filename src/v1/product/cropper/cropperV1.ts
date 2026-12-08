@@ -1,4 +1,4 @@
-import { Inference, StringDict, Page } from "@/v1/parsing/common/index.js";
+import { Inference, StringDict, Page } from "#v1/parsing/common/index.js";
 import { CropperV1Document } from "./cropperV1Document.js";
 import { CropperV1Page } from "./cropperV1Page.js";
 

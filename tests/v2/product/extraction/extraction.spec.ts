@@ -1,7 +1,7 @@
-import { Polygon } from "@/geometry/index.js";
-import { field } from "@/v2/parsing/index.js";
-import { FieldConfidence, ListField, ObjectField, SimpleField } from "@/v2/parsing/inference/field/index.js";
-import { ExtractionResponse } from "@/v2/product/index.js";
+import { Polygon } from "#geometry/index.js";
+import { field } from "#v2/parsing/index.js";
+import { FieldConfidence, ListField, ObjectField, SimpleField } from "#v2/parsing/inference/field/index.js";
+import { ExtractionResponse } from "#v2/product/index.js";
 import assert from "node:assert/strict";
 import { promises as fs } from "node:fs";
 import { describe, it } from "node:test";

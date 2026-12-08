@@ -1,6 +1,6 @@
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 import { OcrInference } from "./ocrInference.js";
-import { BaseResponse } from "@/v2/parsing/index.js";
+import { BaseResponse } from "#v2/parsing/index.js";
 
 /**
  * Response wrapper for OCR product calls.

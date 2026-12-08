@@ -1,5 +1,5 @@
 import { AnnotatedFields } from "./annotatedFields.js";
-import { StringDict } from "@/parsing/index.js";
+import { StringDict } from "#parsing/index.js";
 
 /**
  * A RAG annotation enriched with field-level configuration.

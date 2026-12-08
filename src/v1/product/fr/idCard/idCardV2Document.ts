@@ -2,8 +2,8 @@ import {
   Prediction,
   StringDict,
   cleanOutString,
-} from "@/v1/parsing/common/index.js";
-import { DateField, StringField } from "@/v1/parsing/standard/index.js";
+} from "#v1/parsing/common/index.js";
+import { DateField, StringField } from "#v1/parsing/standard/index.js";
 
 /**
  * Carte Nationale d'Identité API version 2.0 document data.

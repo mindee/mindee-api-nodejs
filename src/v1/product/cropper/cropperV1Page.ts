@@ -1,5 +1,5 @@
-import { StringDict, cleanOutString } from "@/v1/parsing/common/index.js";
-import { PositionField } from "@/v1/parsing/standard/index.js";
+import { StringDict, cleanOutString } from "#v1/parsing/common/index.js";
+import { PositionField } from "#v1/parsing/standard/index.js";
 
 import { CropperV1Document } from "./cropperV1Document.js";
 

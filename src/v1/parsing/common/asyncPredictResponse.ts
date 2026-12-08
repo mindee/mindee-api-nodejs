@@ -1,5 +1,5 @@
 import { ApiResponse } from "./apiResponse.js";
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 import { Inference } from "./inference.js";
 import { Document } from "./document.js";
 

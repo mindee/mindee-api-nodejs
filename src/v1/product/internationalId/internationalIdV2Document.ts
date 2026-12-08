@@ -2,12 +2,12 @@ import {
   Prediction,
   StringDict,
   cleanOutString,
-} from "@/v1/parsing/common/index.js";
+} from "#v1/parsing/common/index.js";
 import {
   ClassificationField,
   DateField,
   StringField,
-} from "@/v1/parsing/standard/index.js";
+} from "#v1/parsing/standard/index.js";
 
 /**
  * International ID API version 2.2 document data.

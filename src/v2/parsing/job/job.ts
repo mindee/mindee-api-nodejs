@@ -1,5 +1,5 @@
-import { StringDict, parseDate } from "@/parsing/index.js";
-import { ErrorResponse } from "@/v2/index.js";
+import { StringDict, parseDate } from "#parsing/index.js";
+import { ErrorResponse } from "#v2/index.js";
 import { JobWebhook } from "./jobWebhook.js";
 
 /**

@@ -1,6 +1,6 @@
-import { logger } from "@/logger.js";
-import { BaseSettings, MindeeApiConstructorProps } from "@/http/baseSettings.js";
-import { MindeeConfigurationError } from "@/errors/index.js";
+import { logger } from "#logger.js";
+import { BaseSettings, MindeeApiConstructorProps } from "#http/baseSettings.js";
+import { MindeeConfigurationError } from "#errors/index.js";
 
 const API_V2_KEY_ENVVAR_NAME: string = "MINDEE_V2_API_KEY";
 const API_V2_HOST_ENVVAR_NAME: string = "MINDEE_V2_API_HOST";

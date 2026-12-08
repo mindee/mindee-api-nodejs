@@ -1,9 +1,9 @@
 import path from "node:path";
 import assert from "node:assert/strict";
 import { describe, it } from "node:test";
-import * as pdf from "@/pdf/index.js";
-import { PageOptions } from "@/input/index.js";
-import { PageOptionsOperation, PathInput } from "@/index.js";
+import * as pdf from "#pdf/index.js";
+import { PageOptions } from "#input/index.js";
+import { PageOptionsOperation, PathInput } from "#index.js";
 import { RESOURCE_PATH } from "../index.js";
 import { hasAllOptionalDependencies } from "../helpers/optionalDeps.js";
 

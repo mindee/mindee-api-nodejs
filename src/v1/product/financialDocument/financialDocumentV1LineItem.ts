@@ -1,6 +1,6 @@
-import { cleanAndTruncate, floatToString } from "@/v1/parsing/common/index.js";
-import { StringDict } from "@/parsing/stringDict.js";
-import { Polygon } from "@/geometry/index.js";
+import { cleanAndTruncate, floatToString } from "#v1/parsing/common/index.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { Polygon } from "#geometry/index.js";
 
 /**
  * List of line item present on the document.

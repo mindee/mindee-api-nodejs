@@ -4,10 +4,10 @@ import { Dispatcher } from "undici";
 import {
   InputSource,
   PageOptions,
-} from "@/input/index.js";
-import { BaseHttpResponse } from "@/http/index.js";
-import { errorHandler } from "@/errors/handler.js";
-import { LOG_LEVELS, logger } from "@/logger.js";
+} from "#input/index.js";
+import { BaseHttpResponse } from "#http/index.js";
+import { errorHandler } from "#errors/handler.js";
+import { LOG_LEVELS, logger } from "#logger.js";
 import {
   ApiSettingsV1,
   Endpoint,

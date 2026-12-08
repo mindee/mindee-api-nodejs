@@ -15,8 +15,8 @@ import {
   INPUT_TYPE_STREAM,
   PathInput,
   StreamInput,
-} from "@/input/index.js";
-import { MindeeInputSourceError } from "@/errors/index.js";
+} from "#input/index.js";
+import { MindeeInputSourceError } from "#errors/index.js";
 import { RESOURCE_PATH, V1_PRODUCT_PATH } from "../index.js";
 import { hasAllOptionalDependencies } from "../helpers/optionalDeps.js";
 

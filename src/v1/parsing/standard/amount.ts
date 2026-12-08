@@ -1,6 +1,6 @@
 import { Field } from "./field.js";
 import { BaseFieldConstructor } from "./base.js";
-import { floatToString } from "@/v1/parsing/common/index.js";
+import { floatToString } from "#v1/parsing/common/index.js";
 
 /**
  * A field containing an amount value.

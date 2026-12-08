@@ -1,5 +1,5 @@
 import { ExtraField } from "./extras.js";
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 
 /**
  * RAG extra payload returned by compatible APIs.

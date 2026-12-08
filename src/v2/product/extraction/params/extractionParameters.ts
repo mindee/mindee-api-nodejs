@@ -1,7 +1,7 @@
-import { StringDict } from "@/parsing/stringDict.js";
+import { StringDict } from "#parsing/stringDict.js";
 import { DataSchema } from "./dataSchema.js";
-import { BaseProductParameters, BaseProductParametersConstructor } from "@/v2/clientOptions/baseProductParameters.js";
-import { logger } from "@/logger.js";
+import { BaseProductParameters, BaseProductParametersConstructor } from "#v2/clientOptions/baseProductParameters.js";
+import { logger } from "#logger.js";
 
 /**
  * Parameters for sending a file to an Extraction product.

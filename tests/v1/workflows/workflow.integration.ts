@@ -1,11 +1,11 @@
 import { beforeEach, describe, it } from "node:test";
 import assert from "node:assert";
 import path from "node:path";
-import * as mindee from "@/index.js";
-import { LocalInputSource } from "@/input/index.js";
-import { OptionalAsyncOptions } from "@/v1/index.js";
-import { FinancialDocumentV1 } from "@/v1/product/index.js";
-import { RAGExtra } from "@/v1/parsing/common/extras/ragExtra.js";
+import * as mindee from "#index.js";
+import { LocalInputSource } from "#input/index.js";
+import { OptionalAsyncOptions } from "#v1/index.js";
+import { FinancialDocumentV1 } from "#v1/product/index.js";
+import { RAGExtra } from "#v1/parsing/common/extras/ragExtra.js";
 import { V1_PRODUCT_PATH } from "../../index.js";
 
 describe("MindeeV1 - Integration - Workflow calls", { timeout: 80_000 }, () => {

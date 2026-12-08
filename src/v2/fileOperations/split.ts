@@ -1,9 +1,9 @@
-import { LocalInputSource } from "@/input/index.js";
-import { MindeeError } from "@/errors/index.js";
-import { PdfExtractor } from "@/pdf/pdfExtractor.js";
-import { logger } from "@/logger.js";
-import { ExtractedPdf } from "@/pdf/extractedPdf.js";
-import { ExtractedPdfs } from "@/pdf/extractedPdfs.js";
+import { LocalInputSource } from "#input/index.js";
+import { MindeeError } from "#errors/index.js";
+import { PdfExtractor } from "#pdf/pdfExtractor.js";
+import { logger } from "#logger.js";
+import { ExtractedPdf } from "#pdf/extractedPdf.js";
+import { ExtractedPdfs } from "#pdf/extractedPdfs.js";
 
 /**
  * Extracts a single specified split from a

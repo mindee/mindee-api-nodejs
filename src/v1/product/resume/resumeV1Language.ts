@@ -1,7 +1,7 @@
 
-import { cleanAndTruncate } from "@/v1/parsing/common/index.js";
-import { StringDict } from "@/parsing/stringDict.js";
-import { Polygon } from "@/geometry/index.js";
+import { cleanAndTruncate } from "#v1/parsing/common/index.js";
+import { StringDict } from "#parsing/stringDict.js";
+import { Polygon } from "#geometry/index.js";
 
 /**
  * The list of languages that the candidate is proficient in.

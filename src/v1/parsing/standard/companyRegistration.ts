@@ -1,6 +1,6 @@
 import { Field } from "./field.js";
 import { BaseFieldConstructor } from "./base.js";
-import { cleanOutString } from "@/v1/parsing/common/index.js";
+import { cleanOutString } from "#v1/parsing/common/index.js";
 
 /**
  * A company registration item.
