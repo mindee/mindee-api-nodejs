@@ -1,30 +1,9 @@
 {
+  "extends": "./tsconfig.base.json",
   "compilerOptions": {
-    "rootDir": "./",
-    "declaration": true,
-    "importHelpers": false,
-    "esModuleInterop": true,
-    "forceConsistentCasingInFileNames": true,
-    "isolatedModules": true,
-    "target": "ES2021",
-    "lib": ["ES2021"],
-    "module": "Node18",
-    "moduleResolution": "Node16",
-    "newLine": "lf",
-    "outDir": "dist",
-    "paths": {
-      "@/*": ["./src/*"]
-    },
-    "types": [
-      "node"
-    ],
-    "resolveJsonModule": true,
-    "skipLibCheck": false,
-    "sourceMap": false,
-    "strict": true,
-    "noImplicitReturns": true,
-    "noFallthroughCasesInSwitch": true
+    "composite": true,
+    "outDir": "dist"
   },
-  "include": ["./src/**/*", "./bin/**/*"],
+  "include": ["./src/**/*", "./bin/**/*", "./package.json"],
   "exclude": ["./node_modules/", "./dist/", "./tests/"]
 }
