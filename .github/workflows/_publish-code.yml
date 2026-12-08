@@ -8,7 +8,9 @@ jobs:
   publish:
     name: Publish release to NPM
     runs-on: ubuntu-latest
-
+    permissions:
+      contents: read
+      id-token: write
     steps:
       - name: Check out Git repository
         uses: actions/checkout@v7
@@ -45,5 +47,4 @@ jobs:
           fi
           echo "Publishing to npm tag: ${npm_tag}"
 
-          npm set "//registry.npmjs.org/:_authToken" ${{ secrets.NPM_PUBLISH_TOKEN }}
-          npm publish --tag="${npm_tag}"
+          npm publish --tag="${npm_tag}" --provenance
