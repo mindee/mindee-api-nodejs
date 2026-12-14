@@ -8,7 +8,8 @@ import { ObjectField } from "./objectField.js";
 import { SimpleField } from "./simpleField.js";
 
 /**
- * Create a field from a server response.
+ * Create a field from a raw server response.
+ *
  * @param serverResponse Server response.
  * @param indentLevel Indent level.
  */
