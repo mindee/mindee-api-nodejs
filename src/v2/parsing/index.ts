@@ -20,3 +20,4 @@ export type { ResponseConstructor } from "./baseResponse.js";
 export { BaseRagAnnotationResponse } from "./baseRagAnnotationResponse.js";
 export type { AnnotationResponseConstructor } from "./baseRagAnnotationResponse.js";
 export * as field from "./inference/field/index.js";
+export * as postprocessing from "./inference/postprocessing/index.js";
