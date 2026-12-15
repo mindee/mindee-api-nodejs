@@ -20,6 +20,7 @@
 - Prefer higher level tests using the shared fixtures rather than low-level tests using inline fixtures.
 - Test descriptions are in indicative mood, i.e. "X does Y" or "X does Y when Z".
   Descriptions must be unique within their test suite/class.
+- Running `npm run test` takes a long time, if the only changes are in the `v2` section, better to run `npm run test:v2`.
 
 ## Releases
 - A release must be in a separate branch called `release/X.X.X` where X.X.X is the version number.

@@ -36,12 +36,19 @@ export class ExtractionResult {
     if (serverResponse["rag"]) {
       this.rag = new RagMetadata(serverResponse["rag"]);
     }
+    if (serverResponse["computed_fields"]) {
+      this.computedFields = new ComputedFields(serverResponse["computed_fields"]);
+    }
   }
 
   /**
    * Returns a readable representation of extracted fields.
    */
   toString(): string {
-    return `Fields\n======\n${this.fields}`;
+    let result = `Fields\n======\n${this.fields}`;
+    if (this.computedFields !== undefined && this.computedFields.size > 0) {
+      result += `\n\nComputed Fields\n===============\n${this.computedFields}`;
+    }
+    return result;
   }
 }

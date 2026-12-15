@@ -1,6 +1,7 @@
 import { Polygon } from "#geometry/index.js";
 import { field } from "#v2/parsing/index.js";
 import { FieldConfidence, ListField, ObjectField, SimpleField } from "#v2/parsing/inference/field/index.js";
+import { ObjectComputedField, SimpleComputedField } from "#v2/parsing/inference/postprocessing/index.js";
 import { ExtractionResponse } from "#v2/product/index.js";
 import assert from "node:assert/strict";
 import { promises as fs } from "node:fs";
@@ -18,6 +19,10 @@ const standardFieldRstPath = path.join(extractionPath, "standard_field_types.rst
 const locationFieldPath = path.join(findocPath, "complete_with_coordinates.json");
 const textContextPath = path.join(extractionPath, "text_context_enabled.json");
 const dataSchemaReplacePath = path.join(extractionPath, "data_schema_replace.json");
+const postprocessingPath = path.join(extractionPath, "postprocessing");
+const postprocessingAllFilledPath = path.join(postprocessingPath, "response_all_filled.json");
+const postprocessingAllFilledRstPath = path.join(postprocessingPath, "response_all_filled.rst");
+const postprocessingErrorsPath = path.join(postprocessingPath, "response_errors.json");
 
 describe("MindeeV2 - Extraction Response", async () => {
   it("all properties are valid", async () => {
@@ -434,6 +439,64 @@ describe("MindeeV2 - Extraction Response", async () => {
     const rag = response.inference.result.rag;
     assert.ok(rag instanceof field.RagMetadata);
     assert.strictEqual(rag?.retrievedDocumentId, undefined);
+  });
+
+  it("computed fields deserialize successfully when all are filled", async () => {
+    const response = await loadV2Response(
+      ExtractionResponse, postprocessingAllFilledPath
+    );
+    const inference = response.inference;
+    assert.notStrictEqual(inference, undefined);
+
+    const computedFields = inference.result.computedFields;
+    assert.ok(computedFields);
+    assert.strictEqual(computedFields.size, 5);
+    assert.strictEqual(computedFields.getSimpleField("is_adult").value, true);
+    assert.strictEqual(
+      computedFields.getSimpleField("complete_address").value,
+      "123 ANY STREET, TORONTO, ON, MOM OMO, Canada"
+    );
+    assert.strictEqual(computedFields.getSimpleField("days_valid").value, -924);
+    assert.strictEqual(computedFields.getListField("given_names_list").items!.length, 2);
+
+    const holder = computedFields.getObjectField("holder");
+    assert.ok(holder);
+    assert.strictEqual(holder.getListField("given_names").items!.length, 2);
+    assert.strictEqual(
+      (holder.getListField("given_names").items![0] as SimpleComputedField).value,
+      "JANE"
+    );
+    assert.strictEqual(holder.getSimpleField("surnames").value, "DOE");
+    assert.strictEqual(holder.getSimpleField("date_of_birth").value, "1975-11-20");
+    assert.strictEqual(holder.getSimpleField("age").value, 51);
+    assert.strictEqual(holder.getObjectField("details").getSimpleField("city").value, "TORONTO");
+
+    const rstString = await fs.readFile(postprocessingAllFilledRstPath, "utf8");
+    assert.strictEqual(response.inference.toString(), rstString);
+  });
+
+  it("computed field error details are exposed", async () => {
+    const response = await loadV2Response(
+      ExtractionResponse, postprocessingErrorsPath
+    );
+    const inference = response.inference;
+    assert.notStrictEqual(inference, undefined);
+
+    const result = inference.result;
+    assert.ok(result.computedFields);
+    assert.strictEqual(result.computedFields.size, 5);
+
+    const errorField = result.computedFields.get("complete_address") as SimpleComputedField;
+    assert.strictEqual(errorField.value, null);
+    assert.ok(errorField.error);
+    assert.ok(errorField.error!.message?.includes("no populated components"));
+    assert.strictEqual(errorField.error!.code, "input_error");
+
+    const holderField = result.computedFields.get("holder") as ObjectComputedField;
+    assert.ok(holderField.fields === undefined || holderField.fields.size === 0);
+    assert.ok(holderField.error);
+    assert.strictEqual(holderField.error!.code, "computation_failed");
+    assert.strictEqual(holderField.error!.message, "Failed to compute object fields.");
   });
 
   it("text context is present and true when enabled", async () => {
