@@ -1,7 +1,7 @@
 ## Code Creation
 - Limit actions to what is asked for, don't fix or add anything on your own. Don't be eager.
-  If there are problems, unforseen consequences, or inconsistencies with instructions: stop and ask for clarification or confirmation.
-- Method and class descriptions should be succint and to the point.
+  If there are problems, unforeseen consequences, or inconsistencies with instructions: stop and ask for clarification or confirmation.
+- Method and class descriptions should be succinct and to the point.
   Never describe in detail *what* is done, this is what the code is for.
   If you feel it's important to describe *why* something is done, ask for confirmation before writing.
 
