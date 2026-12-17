@@ -4,8 +4,8 @@ on:
   workflow_call:
 
 jobs:
-  run-tests-with-optional-dependencies:
-    name: Tests With Optional Dependencies
+  run-tests:
+    name: Tests (Node ${{ matrix.node-version }})
     strategy:
       matrix:
         os:
@@ -28,51 +28,26 @@ jobs:
         with:
           node-version: ${{ matrix.node-version }}
           cache: "npm"
+
+      - name: Install Node.js dependencies without optional dependencies
+        run: npm ci --omit=optional
+
+      - name: Compilation without optional dependencies
+        run: npm run build
+
+      - name: Test code without optional dependencies
+        run: npm run test:light
 
       - name: Set up Poppler on ubuntu
         run: |
             sudo apt-get update
             sudo apt-get install -y poppler-utils
 
-      - name: Install Node.js dependencies
+      - name: Install Node.js dependencies with optional dependencies
         run: npm ci
 
-      - name: Compilation
+      - name: Compilation with optional dependencies
         run: npm run build
 
-      - name: Test code
+      - name: Test code with optional dependencies
         run: npm run test
-
-  run-tests-without-optional-dependencies:
-    name: Tests Without Optional Dependencies
-    strategy:
-      matrix:
-        os:
-          - "ubuntu-latest"
-        node-version:
-          - "20"
-          - "22"
-          - "24"
-          - "26"
-    runs-on: ${{ matrix.os }}
-
-    steps:
-      - name: Check out Git repository
-        uses: actions/checkout@v7
-        with:
-          submodules: recursive
-
-      - name: Set up Node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v7
-        with:
-          node-version: ${{ matrix.node-version }}
-          cache: "npm"
-
-      - name: Install Node.js dependencies
-        run: npm ci --omit=optional
-
-      - name: Compilation
-        run: npm run build
-
-      - name: Test code
-        run: npm run test:light
