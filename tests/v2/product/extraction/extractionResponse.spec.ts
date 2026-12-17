@@ -307,7 +307,7 @@ describe("MindeeV2 - Extraction Response", async () => {
     assert.throws(() => fieldSimpleList.objectItems, /must be ObjectField/);
   });
 
-  it("simple / object / list variants are recognised", async () => {
+  it("object field variants are recognised", async () => {
     const response = await loadV2Response(
       ExtractionResponse, standardFieldPath
     );
