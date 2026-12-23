@@ -489,14 +489,16 @@ describe("MindeeV2 - Extraction Response", async () => {
     const errorField = result.computedFields.get("complete_address") as SimpleComputedField;
     assert.strictEqual(errorField.value, null);
     assert.ok(errorField.error);
-    assert.ok(errorField.error!.message?.includes("no populated components"));
-    assert.strictEqual(errorField.error!.code, "input_error");
+    assert.strictEqual(errorField.error!.code, "POSTPROC-001");
+    assert.strictEqual(errorField.error!.title, "Postprocessing Input Error");
+    assert.ok(errorField.error!.detail?.includes("no populated components"));
 
     const holderField = result.computedFields.get("holder") as ObjectComputedField;
     assert.ok(holderField.fields === undefined || holderField.fields.size === 0);
     assert.ok(holderField.error);
-    assert.strictEqual(holderField.error!.code, "computation_failed");
-    assert.strictEqual(holderField.error!.message, "Failed to compute object fields.");
+    assert.strictEqual(holderField.error!.code, "POSTPROC-002");
+    assert.strictEqual(holderField.error!.title, "Postprocessing Execution Error");
+    assert.strictEqual(holderField.error!.detail, "Failed to compute object fields.");
   });
 
   it("text context is present and true when enabled", async () => {
