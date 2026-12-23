@@ -5,18 +5,24 @@ import { StringDict } from "#parsing/stringDict.js";
  */
 export class PostprocessingError {
   /**
-   * Postprocessing error code.
+   * A machine-readable code specific to the occurrence of the problem.
    */
   code?: string;
 
   /**
-   * Postprocessing error message.
+   * A human-readable explanation specific to the occurrence of the problem.
    */
-  message?: string;
+  detail?: string;
+
+  /**
+   * A short, human-readable summary of the problem.
+   */
+  title?: string;
 
   constructor(serverResponse: StringDict) {
     this.code = serverResponse["code"];
-    this.message = serverResponse["message"];
+    this.detail = serverResponse["detail"];
+    this.title = serverResponse["title"];
   }
 
   /**
@@ -24,8 +30,8 @@ export class PostprocessingError {
    */
   toString(): string {
     if (!this.code) {
-      return this.message ?? "";
+      return this.detail ?? "";
     }
-    return `[${this.code}] ${this.message ?? ""}`;
+    return `[${this.code}] ${this.title ?? ""}: ${this.detail ?? ""}`;
   }
 }
